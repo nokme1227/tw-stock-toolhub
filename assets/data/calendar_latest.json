@@ -1,57 +1,57 @@
 {
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "next_revenue": {
   "deadline": "2026-12-10",
   "label": "2026年11月營收",
-  "days_left": 7
+  "days_left": 6
  },
  "next_earnings": {
   "deadline": "2027-03-31",
   "label": "2027年年報（含 Q4）",
-  "days_left": 118
+  "days_left": 117
  },
  "revenue_schedule": [
   {
    "deadline": "2026-12-10",
    "label": "2026年11月營收",
-   "days_left": 7
+   "days_left": 6
   },
   {
    "deadline": "2027-01-10",
    "label": "2026年12月營收",
-   "days_left": 38
+   "days_left": 37
   },
   {
    "deadline": "2027-02-10",
    "label": "2027年1月營收",
-   "days_left": 69
+   "days_left": 68
   },
   {
    "deadline": "2027-03-10",
    "label": "2027年2月營收",
-   "days_left": 97
+   "days_left": 96
   }
  ],
  "earnings_schedule": [
   {
    "deadline": "2027-03-31",
    "label": "2027年年報（含 Q4）",
-   "days_left": 118
+   "days_left": 117
   },
   {
    "deadline": "2027-05-15",
    "label": "2027年Q1 財報",
-   "days_left": 163
+   "days_left": 162
   },
   {
    "deadline": "2027-08-14",
    "label": "2027年Q2 財報",
-   "days_left": 254
+   "days_left": 253
   },
   {
    "deadline": "2027-11-14",
    "label": "2027年Q3 財報",
-   "days_left": 346
+   "days_left": 345
   }
  ],
  "rules": {
