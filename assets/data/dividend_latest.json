@@ -1,16 +1,16 @@
 {
- "asof": "2026-12-07",
- "price_asof": "2026-12-07",
- "extra_price_asof": "2026-12-07",
+ "asof": "2026-12-08",
+ "price_asof": "2026-12-08",
+ "extra_price_asof": "2026-12-08",
  "sources": {
   "twse": "TWT48U_ALL(openapi)",
   "tpex": "tpex_exright_prepost"
  },
  "counts": {
-  "twse": 64,
-  "tpex": 66,
-  "total": 130,
-  "with_yield": 36
+  "twse": 59,
+  "tpex": 67,
+  "total": 126,
+  "with_yield": 31
  },
  "rows": [
   {
@@ -35,19 +35,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.57
-  },
-  {
-   "date": "2026-12-02",
-   "code": "00406A",
-   "name": "主動中信台灣收益",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.138,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 2.13
+   "yld": null
   },
   {
    "date": "2026-12-02",
@@ -72,30 +60,6 @@
    "sub_ratio": null,
    "sub_price": 0.0,
    "yld": 0.5
-  },
-  {
-   "date": "2026-12-03",
-   "code": "00946",
-   "name": "群益科技高息成長",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.058,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 0.47
-  },
-  {
-   "date": "2026-12-03",
-   "code": "00953B",
-   "name": "群益優選非投等債",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.067,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 0.7
   },
   {
    "date": "2026-12-03",
@@ -135,42 +99,6 @@
   },
   {
    "date": "2026-12-03",
-   "code": "00985B",
-   "name": "群益ESG投等債0-5",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.053,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 0.51
-  },
-  {
-   "date": "2026-12-03",
-   "code": "020038",
-   "name": "元大ESG配息N",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.491,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": null
-  },
-  {
-   "date": "2026-12-03",
-   "code": "1437",
-   "name": "勤益控",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.624652,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 2.14
-  },
-  {
-   "date": "2026-12-03",
    "code": "6160",
    "name": "欣技",
    "market": "上櫃",
@@ -203,7 +131,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.34
+   "yld": 0.31
   },
   {
    "date": "2026-12-04",
@@ -215,7 +143,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.72
+   "yld": 0.7
   },
   {
    "date": "2026-12-04",
@@ -251,7 +179,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.55
+   "yld": 0.54
   },
   {
    "date": "2026-12-08",
@@ -275,7 +203,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.25
+   "yld": 1.22
   },
   {
    "date": "2026-12-08",
@@ -287,7 +215,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 3.3
+   "yld": 3.38
   },
   {
    "date": "2026-12-10",
@@ -323,7 +251,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.26
+   "yld": 2.22
   },
   {
    "date": "2026-12-10",
@@ -371,7 +299,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.74
+   "yld": 2.68
   },
   {
    "date": "2026-12-11",
@@ -407,7 +335,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 3.94
+   "yld": 3.89
   },
   {
    "date": "2026-12-14",
@@ -503,7 +431,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 3.46
+   "yld": 3.64
   },
   {
    "date": "2026-12-16",
@@ -1271,7 +1199,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.9
+   "yld": null
   },
   {
    "date": "2026-12-17",
@@ -1283,7 +1211,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 16.36
+   "yld": 16.43
   },
   {
    "date": "2026-12-17",
@@ -1295,7 +1223,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.53
+   "yld": 2.44
   },
   {
    "date": "2026-12-17",
@@ -1307,7 +1235,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.77
+   "yld": 0.73
   },
   {
    "date": "2026-12-17",
@@ -1319,7 +1247,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.74
+   "yld": 1.72
   },
   {
    "date": "2026-12-18",
@@ -1367,7 +1295,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.31
+   "yld": 1.32
   },
   {
    "date": "2026-12-21",
@@ -1451,7 +1379,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.5
+   "yld": 4.53
+  },
+  {
+   "date": "2026-12-21",
+   "code": "5306",
+   "name": "桂盟",
+   "market": "上市",
+   "type": "息",
+   "cash": 1.247762,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": null,
+   "yld": 1.51
   },
   {
    "date": "2026-12-23",
@@ -1535,7 +1475,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 4.03
+   "yld": 3.99
+  },
+  {
+   "date": "2026-12-23",
+   "code": "6123",
+   "name": "上奇",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 1.0,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 2.56
   },
   {
    "date": "2026-12-29",
@@ -1547,7 +1499,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.13
+   "yld": 1.11
   },
   {
    "date": "2026-12-30",
@@ -1559,7 +1511,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.53
+   "yld": 2.51
   },
   {
    "date": "2027-01-05",
@@ -1571,7 +1523,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.0
+   "yld": 1.96
   }
  ]
 }
