@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-08",
- "price_asof": "2026-12-08",
- "extra_price_asof": "2026-12-08",
+ "asof": "2026-12-09",
+ "price_asof": "2026-12-09",
+ "extra_price_asof": "2026-12-09",
  "sources": {
   "twse": "TWT48U_ALL(openapi)",
   "tpex": "tpex_exright_prepost"
@@ -10,7 +10,7 @@
   "twse": 59,
   "tpex": 67,
   "total": 126,
-  "with_yield": 31
+  "with_yield": 32
  },
  "rows": [
   {
@@ -35,7 +35,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": null
+   "yld": 1.57
   },
   {
    "date": "2026-12-02",
@@ -47,7 +47,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.46
+   "yld": 0.45
   },
   {
    "date": "2026-12-02",
@@ -111,30 +111,6 @@
   },
   {
    "date": "2026-12-04",
-   "code": "2345",
-   "name": "智邦",
-   "market": "上市",
-   "type": "權",
-   "cash": 0.0,
-   "stock_ratio": null,
-   "sub_ratio": 0.01782156,
-   "sub_price": 1217.0,
-   "yld": null
-  },
-  {
-   "date": "2026-12-04",
-   "code": "3701",
-   "name": "大眾控",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.199892,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 0.31
-  },
-  {
-   "date": "2026-12-04",
    "code": "4749",
    "name": "新應材",
    "market": "上櫃",
@@ -143,19 +119,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.7
-  },
-  {
-   "date": "2026-12-04",
-   "code": "7780",
-   "name": "大研生醫*",
-   "market": "上市",
-   "type": "息",
-   "cash": 0.141372,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 1.04
+   "yld": 0.71
   },
   {
    "date": "2026-12-07",
@@ -179,7 +143,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.54
+   "yld": 0.55
   },
   {
    "date": "2026-12-08",
@@ -203,7 +167,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.22
+   "yld": 1.24
   },
   {
    "date": "2026-12-08",
@@ -215,7 +179,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 3.38
+   "yld": 3.34
   },
   {
    "date": "2026-12-10",
@@ -223,11 +187,11 @@
    "name": "元大台灣價值高息",
    "market": "上市",
    "type": "息",
-   "cash": null,
+   "cash": 0.06,
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": null
+   "yld": 0.54
   },
   {
    "date": "2026-12-10",
@@ -251,7 +215,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.22
+   "yld": 2.21
   },
   {
    "date": "2026-12-10",
@@ -311,7 +275,7 @@
    "stock_ratio": 0.02416742,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.44
+   "yld": 0.43
   },
   {
    "date": "2026-12-11",
@@ -335,7 +299,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 3.89
+   "yld": 4.1
   },
   {
    "date": "2026-12-14",
@@ -431,7 +395,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 3.64
+   "yld": 3.68
   },
   {
    "date": "2026-12-16",
@@ -1199,7 +1163,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": null
+   "yld": 0.9
   },
   {
    "date": "2026-12-17",
@@ -1211,7 +1175,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 16.43
+   "yld": 16.63
   },
   {
    "date": "2026-12-17",
@@ -1223,7 +1187,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.44
+   "yld": 2.47
   },
   {
    "date": "2026-12-17",
@@ -1379,7 +1343,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.53
+   "yld": 4.62
   },
   {
    "date": "2026-12-21",
@@ -1391,7 +1355,43 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.51
+   "yld": 1.52
+  },
+  {
+   "date": "2026-12-22",
+   "code": "1727",
+   "name": "中華化",
+   "market": "上市",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.10779602,
+   "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2026-12-22",
+   "code": "4562",
+   "name": "穎漢",
+   "market": "上市",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.14906449,
+   "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2026-12-22",
+   "code": "6924",
+   "name": "榮惠-KY創",
+   "market": "上市",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.07903413,
+   "sub_price": null,
+   "yld": null
   },
   {
    "date": "2026-12-23",
@@ -1475,7 +1475,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 3.99
+   "yld": 4.03
   },
   {
    "date": "2026-12-23",
@@ -1499,7 +1499,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.11
+   "yld": 1.13
   },
   {
    "date": "2026-12-30",
@@ -1511,7 +1511,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.51
+   "yld": 2.53
   },
   {
    "date": "2027-01-05",
@@ -1523,7 +1523,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.96
+   "yld": 1.97
   }
  ]
 }
