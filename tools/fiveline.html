@@ -118,6 +118,9 @@ function detectSplits(rows){
   // 容差 ±12%（KT 2026-11-09 批准，取代舊 2%，與本地掃描同步）：
   // 拆股／面額變更首日漲跌停仍可偵測（5904 比值 9.09、2327 比值 3.845 皆在 ±12% 內；
   // 2% 容差時兩案皆漏）。正常連續兩日收盤比值 ≤1.111，遠離 k=2 下緣 1.79，誤判風險極低。
+  // 2026-12-11 補 k=7：0052 於 2025-11-26 拆股 1 拆 7（245.3→35.04），舊名單無 7 而漏偵，
+  // 還原價留 7 倍斷崖致迴歸全錯（R² 0.127、-2σ 為負）。k=7 區間 [6.25,7.84] 與 5、10 不重疊，
+  // 不會誤判。已知限制：2.5、22、24 及反分割比率未列（皆為槓桿 ETF 或已出窗口）。
   // 注意：此函數只找候選事件，不過濾；股利造成的比值跳變由 adjustTW
   // 以 divImplied 排除，因為除息日遇休市時價格跳變會順延（3293 2024-07-26）。
   const out=[];
@@ -126,7 +129,7 @@ function detectSplits(rows){
     const prev=rows[i-1].close,op=rows[i].open;
     if(!(prev>0&&op>0))continue;
     const ratio=prev/op;
-    for(const k of [2,3,4,5,10,20]){
+    for(const k of [2,3,4,5,7,10,20]){
       if(nearK(ratio,k)){out.push({date:rows[i].date,v:1/k});break;}
       if(nearK(1/ratio,k)){out.push({date:rows[i].date,v:k});break;}
     }
@@ -423,7 +426,7 @@ if(c){document.getElementById('f_code').value=c;fquery();}})();
 </div>
 <footer class="site"><div class="wrap">
 <div>⚠️ 本工具為公開資料整理，不構成投資建議；過去表現不代表未來。</div>
-<div class="meta">資料截至：黃國華六大指標 202609 ｜ 行情 2026-11-09 收盤 ｜ 本頁建置 2026-11-09 23:23</div>
+<div class="meta">資料截至：黃國華六大指標 202610 ｜ 行情 2026-12-10 收盤 ｜ 本頁建置 2026-12-10 20:42</div>
 <div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
 </div></footer>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
