@@ -41,13 +41,14 @@
 <div class="tbl-wrap"><table><thead><tr><th class="l">季度</th><th>營運(億)</th><th>投資(億)</th><th>籌資(億)</th><th>期末現金(億)</th><th>淨變動(億)</th></tr></thead>
 <tbody id="cf_rows"><tr><td class="l" colspan="6">—</td></tr></tbody></table></div>
 <p class="meta">現金流來自 FinMind，流量欄為單季（累計轉換）；金融業無資本支出欄，自由現金流不適用。尚無資料的個股顯示「查無現金流量資料」。</p></div>
+<div class="card"><h3 style="margin-top:0">訂單能見度（合約負債／存貨／資本支出）</h3>
+<p class="meta" id="dt_yoy">—</p>
+<div class="tbl-wrap"><table><thead><tr><th class="l">季度</th><th>合約負債(億)</th><th>佔股本</th><th>佔營收</th><th>存貨(億)</th><th>存貨/營收</th><th>資本支出(億)</th><th>佔股本</th></tr></thead>
+<tbody id="dt_rows"><tr><td class="l" colspan="8">—</td></tr></tbody></table></div>
+<p class="meta">合約負債＝流動＋非流動；佔股本比＝合約負債÷股本、佔營收比＝合約負債÷當季營收、資本支出佔股本比＝當季取得不動產廠房設備÷股本（口徑自定，非官方定義）。「未單列」指財報未在正文單獨列示合約負債（包在其他流動負債），不等於無此科目；標＊者為季報附註人工核實值。資料來源 FinMind，明細涵蓋範圍逐步擴充中。</p></div>
 <div class="card"><h3 style="margin-top:0">股利</h3>
 <div class="tbl-wrap"><table><thead><tr><th class="l">年度</th><th>現金(元/股)</th><th>股票(元/股)</th></tr></thead>
 <tbody id="div_rows"><tr><td class="l" colspan="3">—</td></tr></tbody></table></div></div>
-<div class="card"><h3 style="margin-top:0">估值</h3>
-<div class="tbl-wrap"><table><thead><tr><th class="l">項目</th><th>數值</th></tr></thead>
-<tbody id="val_rows"><tr><td class="l" colspan="2">—</td></tr></tbody></table></div>
-<p class="meta">資料來自 FinMind（殖利率口徑與 TWSE 本益比表一致：最近年度每股股利／收盤價）。僅持股／自選／恐懼區 36 檔有資料，其餘代號查無。</p></div>
 <div class="card"><h3 style="margin-top:0">六大指標評分</h3><div id="h6_box"><p class="meta">—</p></div></div>
 <div class="card"><h3 style="margin-top:0">法說會</h3><div id="br_box"><p class="meta">—</p></div></div>
 </div>
@@ -82,6 +83,8 @@ async function h6shard(c){
     (j.stocks||[]).forEach(s=>{H6S[s.code]=s;}); }catch(e){}
 }
 fetch('../assets/data/briefing.json').then(r=>r.json()).then(j=>{BRF=j.briefings||{};}).catch(()=>{});
+let DT=null;
+const DTREADY=fetch('../assets/data/detail.json').then(r=>r.json()).then(j=>{DT=j;}).catch(()=>{});
 fetch('../assets/data/reports_index.json').then(r=>r.json()).then(j=>{REP_IDX=j;}).catch(()=>{});
 let FUND_IDX=null;
 async function fshard(kind,c){
@@ -113,11 +116,11 @@ async function load(code){
   const msg=document.getElementById('s_msg');
   if(!/^\d{4}$/.test(code)){msg.textContent='請輸入 4 位數字代號。';return;}
   document.getElementById('s_code').value=code;
-  await H6READY; await h6shard(code);
+  await H6READY; await DTREADY; await h6shard(code);
   document.getElementById('st_title').textContent=code+(NAMES[code]?' '+NAMES[code]:'');
   msg.textContent='載入中…';
-  const [rev,inc,bal,div,cf,val]=await Promise.all(
-    ['revenue','income','balance','dividend','cashflow','valuation'].map(k=>fshard(k,code)));
+  const [rev,inc,bal,div,cf]=await Promise.all(
+    ['revenue','income','balance','dividend','cashflow'].map(k=>fshard(k,code)));
   // 月營收
   if(rev&&rev.length){
     const lab=rev.map(r=>r[0]), bv=rev.map(r=>r[1]/1e8), yv=rev.map(r=>r[2]);
@@ -171,19 +174,6 @@ async function load(code){
   document.getElementById('div_rows').innerHTML=(div&&div.length)
     ? div.slice().reverse().map(r=>'<tr><td class="l num">'+r[0]+'</td><td class="num">'+(r[1]==null?'—':Number(r[1]).toFixed(2))+'</td><td class="num">'+(r[2]==null?'—':Number(r[2]).toFixed(2))+'</td></tr>').join('')
     : '<tr><td class="l" colspan="3">查無股利資料（上櫃暫缺）。</td></tr>';
-  // 估值
-  const vr=document.getElementById('val_rows');
-  if(val&&val.length){
-    const v=val[val.length-1];
-    vr.innerHTML='<tr><td class="l">資料日期</td><td class="num">'+v[0]+'</td></tr>'
-      +'<tr><td class="l">殖利率</td><td class="num">'+(v[1]==null?'—':Number(v[1]).toFixed(2)+'%')+'</td></tr>'
-      +'<tr><td class="l">PER</td><td class="num">'+(v[2]==null?'—':Number(v[2]).toFixed(2))+'</td></tr>'
-      +'<tr><td class="l">PBR</td><td class="num">'+(v[3]==null?'—':Number(v[3]).toFixed(2))+'</td></tr>'
-      +'<tr><td class="l">外資持股比</td><td class="num">'+(v[4]==null?'—':Number(v[4]).toFixed(2)+'%')+'</td></tr>'
-      +'<tr><td class="l">發行股數</td><td class="num">'+(v[5]==null?'—':(v[5]/1e8).toFixed(1)+' 億股')+'</td></tr>';
-  }else{
-    vr.innerHTML='<tr><td class="l" colspan="2">查無估值資料（僅持股／自選／恐懼區 36 檔有 FinMind 估值）。</td></tr>';
-  }
   // 六大指標
   const hb=document.getElementById('h6_box'), s=H6S[code];
   const sv=x=>x==null?'—':x;
@@ -195,6 +185,21 @@ async function load(code){
   brb.innerHTML=(bl&&bl.length)
     ? '<ul>'+bl.slice(0,5).map(b=>'<li>'+b[1]+'｜'+b[0]+(NAMES[code]?'':'')+'<br><span class="meta">'+b[2]+'</span></li>').join('')+'</ul>'
     : '<p class="meta">近期無法說會公告。</p>';
+  // 訂單能見度（合約負債／存貨／資本支出）
+  const dt=DT&&DT.stocks?DT.stocks[code]:null;
+  const dty=document.getElementById('dt_yoy');
+  if(dt&&dt.q&&dt.q.length){
+    const ra=dt.rev_asof?dt.rev_asof.slice(0,4)+'/'+dt.rev_asof.slice(4):'';
+    dty.textContent='近 3 個月營收年增 '+pc2(dt.yoy3)+'、近 12 個月 '+pc2(dt.yoy12)+'（月營收截至 '+ra+'）。';
+    const rp=(a,d)=>a==null||!d?'—':(a/d*100).toFixed(1)+'%';
+    document.getElementById('dt_rows').innerHTML=dt.q.slice(-8).reverse().map(r=>{
+      const cl=r[2]==='absent'?'未單列':yi(r[1])+(r[2]==='manual'?'＊':'');
+      return '<tr><td class="l num">'+r[0]+'</td><td class="num">'+cl+'</td><td class="num">'+rp(r[1],r[4])+'</td><td class="num">'+rp(r[1],r[6])+'</td><td class="num">'+yi(r[3])+'</td><td class="num">'+rp(r[3],r[6])+'</td><td class="num">'+yi(r[5])+'</td><td class="num">'+rp(r[5],r[4])+'</td></tr>';
+    }).join('');
+  }else{
+    dty.textContent='—';
+    document.getElementById('dt_rows').innerHTML='<tr><td class="l" colspan="8">尚無明細資料（涵蓋範圍逐步擴充中）。</td></tr>';
+  }
   // 籌碼 tab 摘要
   document.getElementById('chip_sum').textContent='代號 '+code+(NAMES[code]?' '+NAMES[code]:'')+' 的籌碼數據（法人／融資券／集保）在籌碼工具頁查看。';
   document.getElementById('go_chips').href='chips.html?code='+code;
@@ -222,7 +227,7 @@ document.getElementById('s_code').addEventListener('keydown',e=>{if(e.key==='Ent
 </div>
 <footer class="site"><div class="wrap">
 <div>⚠️ 本工具為公開資料整理，不構成投資建議；過去表現不代表未來。</div>
-<div class="meta">資料截至：黃國華六大指標 202609 ｜ 行情 2026-11-10 收盤 ｜ 本頁建置 2026-11-10 20:41</div>
+<div class="meta">資料截至：黃國華六大指標 202611 ｜ 行情 2026-12-11 收盤 ｜ 本頁建置 2026-12-12 11:45</div>
 <div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
 </div></footer>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
