@@ -1,30 +1,30 @@
 {
- "asof": "2026-12-10",
- "score_month": "202610",
- "fear_asof": "2026-12-09",
- "div_asof": "2026-12-10",
+ "asof": "2026-12-14",
+ "score_month": "202611",
+ "fear_asof": "2026-12-11",
+ "div_asof": "2026-12-14",
  "items": [
   {
    "code": "2395",
    "name": "研華",
-   "close": 674.0,
+   "close": 676.0,
    "score": 3.5,
-   "score_month": "202610",
+   "score_month": "202611",
    "trend": null,
    "tech": [
     {
-     "flag": "rsi_hot",
-     "label": "RSI過熱",
-     "value": 75.7,
-     "value_label": "RSI"
+     "flag": "volume",
+     "label": "量能放大",
+     "value": 2.34,
+     "value_label": "量比"
     }
    ],
    "inst": {
     "trust": {
      "dir": "buy",
-     "days": 7,
-     "cum5": 1834,
-     "latest": 73
+     "days": 9,
+     "cum5": 3523,
+     "latest": 1836
     }
    },
    "next_exdiv": null,
@@ -33,30 +33,17 @@
   {
    "code": "2049",
    "name": "上銀",
-   "close": 319.0,
-   "score": 3.33,
-   "score_month": "202610",
+   "close": 284.0,
+   "score": 3.17,
+   "score_month": "202611",
    "trend": null,
-   "tech": [
-    {
-     "flag": "volume",
-     "label": "量能放大",
-     "value": 1.93,
-     "value_label": "量比"
-    },
-    {
-     "flag": "rsi_hot",
-     "label": "RSI過熱",
-     "value": 77.4,
-     "value_label": "RSI"
-    }
-   ],
+   "tech": [],
    "inst": {
     "trust": {
      "dir": "buy",
-     "days": 6,
-     "cum5": 1086,
-     "latest": 312
+     "days": 8,
+     "cum5": 1165,
+     "latest": 179
     }
    },
    "next_exdiv": null,
@@ -65,9 +52,9 @@
   {
    "code": "7769",
    "name": "鴻勁",
-   "close": 3055.0,
+   "close": 2685.0,
    "score": 3.5,
-   "score_month": "202610",
+   "score_month": "202611",
    "trend": null,
    "tech": [],
    "inst": {},
@@ -80,19 +67,12 @@
   {
    "code": "2308",
    "name": "台達電",
-   "close": 1045.0,
+   "close": 940.0,
    "score": 3.33,
-   "score_month": "202610",
+   "score_month": "202611",
    "trend": null,
    "tech": [],
-   "inst": {
-    "trust": {
-     "dir": "sell",
-     "days": 4,
-     "cum5": -2402,
-     "latest": -1179
-    }
-   },
+   "inst": {},
    "next_exdiv": null,
    "fear": {
     "zone": "fear",
@@ -102,42 +82,44 @@
   {
    "code": "2345",
    "name": "智邦",
-   "close": 1685.0,
+   "close": 1655.0,
    "score": 3.17,
-   "score_month": "202610",
-   "trend": null,
-   "tech": [
-    {
-     "flag": "volume",
-     "label": "量能放大",
-     "value": 1.66,
-     "value_label": "量比"
-    }
-   ],
-   "inst": {},
-   "next_exdiv": null,
-   "fear": null
-  },
-  {
-   "code": "3665",
-   "name": "貿聯-KY",
-   "close": 1435.0,
-   "score": 3.17,
-   "score_month": "202610",
+   "score_month": "202611",
    "trend": null,
    "tech": [],
-   "inst": {
-    "trust": {
-     "dir": "sell",
-     "days": 5,
-     "cum5": -2726,
-     "latest": -275
-    }
-   },
+   "inst": {},
    "next_exdiv": null,
    "fear": {
     "zone": "fear",
     "zone_zh": "恐懼"
+   }
+  },
+  {
+   "code": "3665",
+   "name": "貿聯-KY",
+   "close": 1315.0,
+   "score": 3.17,
+   "score_month": "202611",
+   "trend": null,
+   "tech": [],
+   "inst": {
+    "foreign": {
+     "dir": "buy",
+     "days": 5,
+     "cum5": 2015,
+     "latest": 581
+    },
+    "trust": {
+     "dir": "sell",
+     "days": 7,
+     "cum5": -2473,
+     "latest": -127
+    }
+   },
+   "next_exdiv": null,
+   "fear": {
+    "zone": "extreme_fear",
+    "zone_zh": "極度恐懼"
    }
   }
  ]
