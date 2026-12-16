@@ -83,8 +83,13 @@ async function h6shard(c){
     (j.stocks||[]).forEach(s=>{H6S[s.code]=s;}); }catch(e){}
 }
 fetch('../assets/data/briefing.json').then(r=>r.json()).then(j=>{BRF=j.briefings||{};}).catch(()=>{});
-let DT=null;
-const DTREADY=fetch('../assets/data/detail.json').then(r=>r.json()).then(j=>{DT=j;}).catch(()=>{});
+let DT=null, DTSHARD='';
+async function dtready(code){
+  if(DTSHARD===code[0]) return;
+  DTSHARD=code[0]; DT=null;
+  try{ const r=await fetch('../assets/data/detail_'+code[0]+'.json');
+    if(r.ok) DT=await r.json(); }catch(e){}
+}
 fetch('../assets/data/reports_index.json').then(r=>r.json()).then(j=>{REP_IDX=j;}).catch(()=>{});
 let FUND_IDX=null;
 async function fshard(kind,c){
@@ -116,7 +121,7 @@ async function load(code){
   const msg=document.getElementById('s_msg');
   if(!/^\d{4}$/.test(code)){msg.textContent='請輸入 4 位數字代號。';return;}
   document.getElementById('s_code').value=code;
-  await H6READY; await DTREADY; await h6shard(code);
+  await H6READY; await dtready(code); await h6shard(code);
   document.getElementById('st_title').textContent=code+(NAMES[code]?' '+NAMES[code]:'');
   msg.textContent='載入中…';
   const [rev,inc,bal,div,cf]=await Promise.all(
@@ -227,7 +232,7 @@ document.getElementById('s_code').addEventListener('keydown',e=>{if(e.key==='Ent
 </div>
 <footer class="site"><div class="wrap">
 <div>⚠️ 本工具為公開資料整理，不構成投資建議；過去表現不代表未來。</div>
-<div class="meta">資料截至：黃國華六大指標 202611 ｜ 行情 2026-12-11 收盤 ｜ 本頁建置 2026-12-12 11:45</div>
+<div class="meta">資料截至：黃國華六大指標 202611 ｜ 行情 2026-12-16 收盤 ｜ 本頁建置 2026-12-16 20:42</div>
 <div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
 </div></footer>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
