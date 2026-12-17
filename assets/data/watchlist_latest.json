@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-17",
  "score_month": "202611",
- "fear_asof": "2026-12-11",
- "div_asof": "2026-12-14",
+ "fear_asof": "2026-12-16",
+ "div_asof": "2026-12-17",
  "items": [
   {
    "code": "2395",
    "name": "研華",
-   "close": 676.0,
+   "close": 706.0,
    "score": 3.5,
    "score_month": "202611",
    "trend": null,
@@ -15,16 +15,16 @@
     {
      "flag": "volume",
      "label": "量能放大",
-     "value": 2.34,
+     "value": 1.87,
      "value_label": "量比"
     }
    ],
    "inst": {
     "trust": {
      "dir": "buy",
-     "days": 9,
-     "cum5": 3523,
-     "latest": 1836
+     "days": 12,
+     "cum5": 3338,
+     "latest": 196
     }
    },
    "next_exdiv": null,
@@ -33,7 +33,7 @@
   {
    "code": "2049",
    "name": "上銀",
-   "close": 284.0,
+   "close": 320.5,
    "score": 3.17,
    "score_month": "202611",
    "trend": null,
@@ -41,9 +41,9 @@
    "inst": {
     "trust": {
      "dir": "buy",
-     "days": 8,
-     "cum5": 1165,
-     "latest": 179
+     "days": 11,
+     "cum5": 532,
+     "latest": 65
     }
    },
    "next_exdiv": null,
@@ -52,11 +52,18 @@
   {
    "code": "7769",
    "name": "鴻勁",
-   "close": 2685.0,
+   "close": 2840.0,
    "score": 3.5,
    "score_month": "202611",
    "trend": null,
-   "tech": [],
+   "tech": [
+    {
+     "flag": "volume",
+     "label": "量能放大",
+     "value": 1.71,
+     "value_label": "量比"
+    }
+   ],
    "inst": {},
    "next_exdiv": null,
    "fear": {
@@ -67,7 +74,7 @@
   {
    "code": "2308",
    "name": "台達電",
-   "close": 940.0,
+   "close": 1035.0,
    "score": 3.33,
    "score_month": "202611",
    "trend": null,
@@ -82,38 +89,29 @@
   {
    "code": "2345",
    "name": "智邦",
-   "close": 1655.0,
+   "close": 1830.0,
    "score": 3.17,
    "score_month": "202611",
    "trend": null,
    "tech": [],
    "inst": {},
    "next_exdiv": null,
-   "fear": {
-    "zone": "fear",
-    "zone_zh": "恐懼"
-   }
+   "fear": null
   },
   {
    "code": "3665",
    "name": "貿聯-KY",
-   "close": 1315.0,
+   "close": 1330.0,
    "score": 3.17,
    "score_month": "202611",
    "trend": null,
    "tech": [],
    "inst": {
-    "foreign": {
-     "dir": "buy",
-     "days": 5,
-     "cum5": 2015,
-     "latest": 581
-    },
     "trust": {
      "dir": "sell",
-     "days": 7,
-     "cum5": -2473,
-     "latest": -127
+     "days": 10,
+     "cum5": -2097,
+     "latest": -146
     }
    },
    "next_exdiv": null,
