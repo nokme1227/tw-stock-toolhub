@@ -1,18 +1,78 @@
 {
- "asof": "2026-12-18",
- "price_asof": "2026-12-18",
- "extra_price_asof": "2026-12-18",
+ "asof": "2026-12-21",
+ "price_asof": "2026-12-21",
+ "extra_price_asof": "2026-12-21",
  "sources": {
   "twse": "TWT48U_ALL(openapi)",
   "tpex": "tpex_exright_prepost"
  },
  "counts": {
-  "twse": 58,
-  "tpex": 0,
-  "total": 58,
-  "with_yield": 44
+  "twse": 59,
+  "tpex": 67,
+  "total": 126,
+  "with_yield": 57
  },
  "rows": [
+  {
+   "date": "2026-12-15",
+   "code": "00942B",
+   "name": "台新美A公司債20+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.062,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-15",
+   "code": "00970B",
+   "name": "台新BBB投等債20+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.05,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-15",
+   "code": "00980B",
+   "name": "台新特選IG債10+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.047,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-15",
+   "code": "00989B",
+   "name": "台新美國非投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.066,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-15",
+   "code": "8299",
+   "name": "群聯",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 60.47193016,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 3.95
+  },
   {
    "date": "2026-12-16",
    "code": "00404A",
@@ -23,7 +83,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.04
+   "yld": 3.94
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00687B",
+   "name": "國泰20年美債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.331,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -35,7 +107,187 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.46
+   "yld": 0.45
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00740B",
+   "name": "富邦全球投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.185,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00741B",
+   "name": "富邦全球非投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.199,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00764B",
+   "name": "群益25年美債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.347,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00772B",
+   "name": "中信高評級公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.14,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00773B",
+   "name": "中信優先金融債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.145,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00777B",
+   "name": "凱基AAA至A公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.14,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00778B",
+   "name": "凱基金融債20+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.145,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00779B",
+   "name": "凱基美債25+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.34,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00781B",
+   "name": "國泰A級科技債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.55,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00792B",
+   "name": "群益A級公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.461,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00840B",
+   "name": "凱基IG精選15+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.13,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00853B",
+   "name": "統一美債10年Aa-A",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.347,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00859B",
+   "name": "群益0-1年美債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.53,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00862B",
+   "name": "中信投資級公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.42,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00863B",
+   "name": "中信全球電信債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.42,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -47,7 +299,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 3.55
+   "yld": 3.44
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00890B",
+   "name": "凱基ESG BBB債15+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.15,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -59,7 +323,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.38
+   "yld": 1.35
   },
   {
    "date": "2026-12-16",
@@ -71,7 +335,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.76
+   "yld": 0.75
   },
   {
    "date": "2026-12-16",
@@ -83,7 +347,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.17
+   "yld": 2.11
   },
   {
    "date": "2026-12-16",
@@ -95,7 +359,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.88
+   "yld": 4.75
   },
   {
    "date": "2026-12-16",
@@ -107,7 +371,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.09
+   "yld": 4.02
   },
   {
    "date": "2026-12-16",
@@ -119,7 +383,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 7.7
+   "yld": 7.55
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00933B",
+   "name": "國泰10Y+金融債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.073,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -131,7 +407,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.58
+   "yld": 1.54
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00937B",
+   "name": "群益ESG投等債20+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.072,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -143,7 +431,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.2
+   "yld": 1.16
   },
   {
    "date": "2026-12-16",
@@ -155,7 +443,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.6
+   "yld": 0.59
   },
   {
    "date": "2026-12-16",
@@ -171,6 +459,18 @@
   },
   {
    "date": "2026-12-16",
+   "code": "00948B",
+   "name": "中信優息投資級債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.045,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
    "code": "00952",
    "name": "凱基台灣AI50",
    "market": "上市",
@@ -179,7 +479,31 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.88
+   "yld": 0.85
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00955",
+   "name": "中信日本商社",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 1.1,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00957B",
+   "name": "兆豐US優選投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.066,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -191,7 +515,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.5
+   "yld": 0.49
   },
   {
    "date": "2026-12-16",
@@ -203,7 +527,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.85
+   "yld": 0.84
   },
   {
    "date": "2026-12-16",
@@ -215,7 +539,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.62
+   "yld": 0.61
   },
   {
    "date": "2026-12-16",
@@ -227,7 +551,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 6.28
+   "yld": 6.13
   },
   {
    "date": "2026-12-16",
@@ -251,7 +575,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.21
+   "yld": 1.18
   },
   {
    "date": "2026-12-16",
@@ -263,7 +587,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.13
+   "yld": 1.09
   },
   {
    "date": "2026-12-16",
@@ -275,7 +599,31 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.42
+   "yld": 1.38
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00980D",
+   "name": "主動聯博投等入息",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.114,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00980T",
+   "name": "平衡凱基美國TOP",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.345,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -287,7 +635,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.77
+   "yld": 0.76
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00981D",
+   "name": "主動中信非投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.072,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -300,6 +660,18 @@
    "sub_ratio": null,
    "sub_price": null,
    "yld": 0.74
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00982B",
+   "name": "FT投資級債20+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.045,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -327,6 +699,30 @@
   },
   {
    "date": "2026-12-16",
+   "code": "00985D",
+   "name": "主動貝萊德優投等",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.061,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00988B",
+   "name": "玉山嚴選非投債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.151,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
    "code": "00991B",
    "name": "貝萊德A級公司債",
    "market": "上市",
@@ -339,6 +735,18 @@
   },
   {
    "date": "2026-12-16",
+   "code": "00992B",
+   "name": "街口優息非投債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.1,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-16",
    "code": "00999A",
    "name": "主動野村臺灣高息",
    "market": "上市",
@@ -347,7 +755,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.62
+   "yld": 1.59
   },
   {
    "date": "2026-12-17",
@@ -383,7 +791,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 3.03
+   "yld": 3.01
   },
   {
    "date": "2026-12-17",
@@ -395,7 +803,31 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.68
+   "yld": 1.63
+  },
+  {
+   "date": "2026-12-17",
+   "code": "00986D",
+   "name": "主動復華金融債息",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.09,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-17",
+   "code": "00998A",
+   "name": "主動復華金融股息",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.38,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-17",
@@ -407,7 +839,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": null
+   "yld": 0.9
   },
   {
    "date": "2026-12-17",
@@ -419,7 +851,31 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 22.22
+   "yld": 22.29
+  },
+  {
+   "date": "2026-12-17",
+   "code": "6021",
+   "name": "美好證",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 1.01209612,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 2.58
+  },
+  {
+   "date": "2026-12-17",
+   "code": "6548",
+   "name": "長科*",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.45,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 0.77
   },
   {
    "date": "2026-12-17",
@@ -443,7 +899,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 5.53
+   "yld": 5.35
   },
   {
    "date": "2026-12-18",
@@ -455,7 +911,43 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 5.67
+   "yld": 5.52
+  },
+  {
+   "date": "2026-12-18",
+   "code": "00981B",
+   "name": "第一金優選非投債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.064,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-18",
+   "code": "5278",
+   "name": "尚凡*",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.30810707,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 1.34
+  },
+  {
+   "date": "2026-12-21",
+   "code": "00697B",
+   "name": "元大美債7-10",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.33,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -467,7 +959,55 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.12
+   "yld": 2.14
+  },
+  {
+   "date": "2026-12-21",
+   "code": "00751B",
+   "name": "元大AAA至A公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.43,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-21",
+   "code": "00787B",
+   "name": "元大10年IG醫療債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.41,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-21",
+   "code": "00967B",
+   "name": "元大優息美債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.033,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-21",
+   "code": "00968B",
+   "name": "元大優息投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.043,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -479,7 +1019,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.41
+   "yld": 4.58
   },
   {
    "date": "2026-12-21",
@@ -491,7 +1031,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.48
+   "yld": 1.49
   },
   {
    "date": "2026-12-22",
@@ -531,6 +1071,42 @@
   },
   {
    "date": "2026-12-23",
+   "code": "00836B",
+   "name": "永豐10年A公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-23",
+   "code": "00856B",
+   "name": "永豐1-3年美公債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-23",
+   "code": "00857B",
+   "name": "永豐20年美公債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-23",
    "code": "00907",
    "name": "永豐優息存股",
    "market": "上市",
@@ -539,6 +1115,30 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2026-12-23",
+   "code": "00958B",
+   "name": "永豐ESG銀行債15+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-23",
+   "code": "00990B",
+   "name": "國泰收益非投等債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
    "yld": null
   },
   {
@@ -563,7 +1163,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.85
+   "yld": 2.84
   },
   {
    "date": "2026-12-23",
@@ -578,6 +1178,90 @@
    "yld": null
   },
   {
+   "date": "2026-12-23",
+   "code": "6121",
+   "name": "新普",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 11.28,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 3.64
+  },
+  {
+   "date": "2026-12-23",
+   "code": "6123",
+   "name": "上奇",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 1.0,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 2.5
+  },
+  {
+   "date": "2026-12-24",
+   "code": "6231",
+   "name": "系微",
+   "market": "上櫃",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.04380951,
+   "sub_price": 158.0,
+   "yld": null
+  },
+  {
+   "date": "2026-12-28",
+   "code": "6629",
+   "name": "泰金-KY",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 4.79945863,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 4.8
+  },
+  {
+   "date": "2026-12-28",
+   "code": "7728",
+   "name": "光焱科技",
+   "market": "上櫃",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.07146624,
+   "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2026-12-29",
+   "code": "4556",
+   "name": "旭然",
+   "market": "上櫃",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.07091722,
+   "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2026-12-29",
+   "code": "6488",
+   "name": "環球晶",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 6.0,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 1.05
+  },
+  {
    "date": "2026-12-30",
    "code": "1707",
    "name": "葡萄王",
@@ -587,7 +1271,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.49
+   "yld": 2.46
   },
   {
    "date": "2026-12-30",
@@ -599,7 +1283,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.48
+   "yld": 2.45
   },
   {
    "date": "2026-12-30",
@@ -623,7 +1307,19 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.03
+   "yld": 1.98
+  },
+  {
+   "date": "2026-12-31",
+   "code": "6763",
+   "name": "綠界科技*",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 0.8,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 2.44
   },
   {
    "date": "2026-12-31",
@@ -663,6 +1359,66 @@
   },
   {
    "date": "2027-01-04",
+   "code": "00950B",
+   "name": "凱基A級公司債",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2027-01-04",
+   "code": "00959B",
+   "name": "大華投等美債15Y+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2027-01-04",
+   "code": "00966B",
+   "name": "統一ESG投等債15+",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2027-01-04",
+   "code": "00983B",
+   "name": "大華優利美公債20",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2027-01-04",
+   "code": "00984B",
+   "name": "大華優利美A債15",
+   "market": "上櫃",
+   "type": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": null
+  },
+  {
+   "date": "2027-01-04",
    "code": "00984D",
    "name": "主動聯博全球非投",
    "market": "上市",
@@ -672,6 +1428,30 @@
    "sub_ratio": null,
    "sub_price": null,
    "yld": null
+  },
+  {
+   "date": "2027-01-04",
+   "code": "3265",
+   "name": "台星科",
+   "market": "上櫃",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.12439303,
+   "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2027-01-05",
+   "code": "2454",
+   "name": "聯發科",
+   "market": "上市",
+   "type": "息",
+   "cash": 24.5,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": null,
+   "yld": 0.64
   },
   {
    "date": "2027-01-05",
@@ -698,6 +1478,18 @@
    "yld": null
   },
   {
+   "date": "2027-01-05",
+   "code": "5483",
+   "name": "中美晶",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 2.8,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 1.87
+  },
+  {
    "date": "2027-01-06",
    "code": "00946",
    "name": "群益科技高息成長",
@@ -706,6 +1498,30 @@
    "cash": null,
    "stock_ratio": null,
    "sub_ratio": null,
+   "sub_price": null,
+   "yld": null
+  },
+  {
+   "date": "2027-01-06",
+   "code": "6561",
+   "name": "是方",
+   "market": "上櫃",
+   "type": "息",
+   "cash": 6.8,
+   "stock_ratio": null,
+   "sub_ratio": null,
+   "sub_price": 0.0,
+   "yld": 1.82
+  },
+  {
+   "date": "2027-01-06",
+   "code": "8038",
+   "name": "長園科",
+   "market": "上櫃",
+   "type": "權",
+   "cash": 0.0,
+   "stock_ratio": null,
+   "sub_ratio": 0.12845588,
    "sub_price": null,
    "yld": null
   }
