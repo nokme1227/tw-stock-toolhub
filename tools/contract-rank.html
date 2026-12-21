@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>合約負債排行榜｜台股研究工具站</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{background:#e5e7eb}
+.arrow{font-size:.75rem;color:var(--muted)}
+.toolbar{margin:6px 0 10px}
+.toolbar input{padding:6px 10px;border:1px solid var(--line);border-radius:6px;font:inherit}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1>台股研究工具站</h1>
+<p>台股基本面研究工具 · 總覽＋工具目錄</p>
+</div></header>
+<div class="wrap">
+<nav class="back"><a href="../index.html">← 回工具總覽</a></nav>
+<div class="card">
+<h2 style="margin-top:0">合約負債排行榜（訂單能見度）</h2>
+<p class="meta">資料截至 2026Q3 季報｜合約負債＝流動＋非流動，季增幅為 2026Q3 對 2026Q2；
+占比＝合約負債 ÷ 近 12 月營收（2025/12–2026/11）。全市場 1,994 檔中
+473 檔合約負債未單列（財報未揭露此科目，不等於沒有）不入榜；
+1,521 檔有值。點欄位標題可排序。</p>
+<p class="meta">口徑：主榜與分組榜篩選 2026Q3 合約負債 ≥5 億、占近 12 月營收 ≥5%、
+近 12 月營收滿 12 個月且 ≥1 億。預收款性質產業（建材營造＝預售屋款、
+觀光餐旅＝住宿/餐券預收、航運業＝機票/運費預收）及龍巖（殯葬禮儀預收）
+不進主榜，獨立分組呈現於下方——這類合約負債是先收錢後交貨/服務，
+占比可以衝到數百 %，與接單能見度不是同一件事。金融業合約負債屬
+保險/金融負債性質且月營收口徑不同，整體不入榜。標＊者為財報附註
+人工值（未單列於資產負債表），無前季值時季增幅不可算，不補猜。
+合約負債只能作訂單能見度輔助指標，不能單獨驗證是否可投資。</p>
+<div class="toolbar"><input id="q" type="text" placeholder="搜尋代號或名稱（主榜）"></div>
+<h3>主榜（120 檔，預設依季增幅排序）</h3>
+<div class="tbl-wrap"><table id="tbl-main"></table></div>
+<h3>金額前 20（非預收款產業，不限占比門檻）</h3>
+<div class="tbl-wrap"><table id="tbl-amount"></table></div>
+<h3>預收款性質分組（66 檔：建材營造 50 檔、觀光餐旅 9 檔、航運業 6 檔、其他 1 檔）</h3>
+<div class="tbl-wrap"><table id="tbl-group"></table></div>
+<p class="meta">以下為公開財報資料整理，不構成投資建議。資料截至 2026Q3 季報、
+月營收至 2026/11。產業分類＝六大指標庫大分類（202611 月快照），
+缺漏以 FinMind TaiwanStockInfo 補齊。</p>
+</div>
+</div>
+<script>
+var COLS=[
+ {k:'rank',t:'#',num:true},
+ {k:'code',t:'代號',left:true},
+ {k:'name',t:'公司',left:true},
+ {k:'ind',t:'產業',left:true},
+ {k:'amt',t:'2026Q3 合約負債（億）',num:true},
+ {k:'qoq',t:'季增幅',num:true},
+ {k:'ratio',t:'占近12月營收',num:true}
+];
+function fmtAmt(r){return r.amt.toLocaleString('zh-Hant',{minimumFractionDigits:1,maximumFractionDigits:1})+(r.manual?'＊':'');}
+function fmtPct(v){return v===null?'—':(v>0?'+':'')+v.toFixed(1)+'%';}
+function render(id,rows,state){
+  var sorted=rows.slice();
+  if(state.key){
+    sorted.sort(function(a,b){
+      var x=a[state.key],y=b[state.key];
+      if(x===null||x===undefined)return 1;
+      if(y===null||y===undefined)return -1;
+      var c=(typeof x==='string')?x.localeCompare(y):x-y;
+      return state.asc?c:-c;
+    });
+  }
+  var h='<thead><tr>'+COLS.map(function(c){
+    var arrow=state.key===c.k?' <span class="arrow">'+(state.asc?'▲':'▼')+'</span>':'';
+    return '<th class="'+(c.left?'l ':'')+(c.k==='rank'?'':'sortable')+'" data-k="'+c.k+'">'+c.t+arrow+'</th>';
+  }).join('')+'</tr></thead><tbody>';
+  sorted.forEach(function(r,i){
+    h+='<tr><td class="num">'+(i+1)+'</td>'
+      +'<td class="l num"><a href="stock.html?code='+r.code+'">'+r.code+'</a></td>'
+      +'<td class="l">'+r.name+'</td><td class="l">'+r.ind+'</td>'
+      +'<td class="num">'+fmtAmt(r)+'</td>'
+      +'<td class="num '+(r.qoq>0?'up':(r.qoq<0?'down':''))+'">'+fmtPct(r.qoq)+'</td>'
+      +'<td class="num">'+(r.ratio===null?'—':r.ratio.toFixed(1)+'%')+'</td></tr>';
+  });
+  document.getElementById(id).innerHTML=h+'</tbody>';
+  document.querySelectorAll('#'+id+' th.sortable').forEach(function(th){
+    th.addEventListener('click',function(){
+      if(state.key===th.dataset.k)state.asc=!state.asc;
+      else{state.key=th.dataset.k;state.asc=false;}
+      render(id,rows,state);
+    });
+  });
+}
+fetch('../assets/data/contract_rank.json').then(function(r){return r.json();}).then(function(d){
+  var mainState={key:'qoq',asc:false},groupState={key:'qoq',asc:false},amtState={key:'amt',asc:false};
+  render('tbl-main',d.main,mainState);
+  render('tbl-amount',d.amount,amtState);
+  render('tbl-group',d.group,groupState);
+  document.getElementById('q').addEventListener('input',function(e){
+    var kw=e.target.value.trim();
+    var rows=kw?d.main.filter(function(r){return r.code.indexOf(kw)>=0||r.name.indexOf(kw)>=0;}):d.main;
+    render('tbl-main',rows,mainState);
+  });
+});
+</script>
+</body>
+</html>
