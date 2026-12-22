@@ -1,7 +1,7 @@
 {
  "asof": "2026-12-21",
  "score_month": "202611",
- "fear_asof": "2026-12-18",
+ "fear_asof": "2026-12-21",
  "div_asof": "2026-12-21",
  "items": [
   {
@@ -27,7 +27,7 @@
     {
      "flag": "rsi_hot",
      "label": "RSI過熱",
-     "value": 79.7,
+     "value": 76.1,
      "value_label": "RSI"
     }
    ],
@@ -123,14 +123,7 @@
    "score": 3.0,
    "score_month": "202611",
    "trend": null,
-   "tech": [
-    {
-     "flag": "rsi_cold",
-     "label": "RSI超賣",
-     "value": 23.3,
-     "value_label": "RSI"
-    }
-   ],
+   "tech": [],
    "inst": {
     "trust": {
      "dir": "sell",
