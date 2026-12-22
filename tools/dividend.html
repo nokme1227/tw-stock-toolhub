@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>除權息行事曆｜台股研究工具站</title>
+<title>除權息 × 財報／營收公布｜台股研究工具站</title>
 <link rel="stylesheet" href="../assets/style.css">
+<style>
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab-btn{flex:1;min-width:140px;padding:10px 14px;border:1px solid var(--line);
+border-radius:10px;background:var(--card);color:var(--ink);font-size:1rem;
+font-weight:700;cursor:pointer;font-family:inherit}
+.tab-btn.active{background:var(--accent-bg);color:#3b2f04;border-color:var(--accent-bg)}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -13,6 +22,12 @@
 </div></header>
 <div class="wrap">
 <nav class="back"><a href="../index.html">← 回工具總覽</a></nav>
+<div class="tabs" role="tablist">
+<button class="tab-btn active" type="button" data-tab="dividend">除權息</button>
+<button class="tab-btn" type="button" data-tab="calendar">財報／營收公布</button>
+</div>
+<div class="tab-pane active" id="pane-dividend">
+
 <div class="card">
 <h2 style="margin-top:0">除權息行事曆</h2>
 <p class="meta" id="meta">資料來源：證交所除權除息預告表（TWT48U_ALL）＋櫃買中心除權除息預告表（tpex_exright_prepost），上市＋上櫃。預告表只列未來約三週內已公告的事件，超出範圍者尚未公告；現金股利「待公告」者不列入殖利率排行。殖利率＝單次預告現金股利／最新收盤，非年化殖利率（ETF 月配息單次數字偏低屬正常）。不構成投資建議。</p>
@@ -40,6 +55,52 @@
 <div class="tbl-wrap"><table><thead><tr><th class="l">除權息日</th><th class="l">代號</th><th class="l">名稱</th><th>市場</th><th>類別</th><th>現金股利</th><th>無償配股率</th><th>殖利率</th></tr></thead><tbody id="r_q"></tbody></table></div>
 </div>
 </div>
+<div class="tab-pane" id="pane-calendar">
+
+<div class="card">
+<h2 style="margin-top:0">財報／營收公布行事曆</h2>
+<p class="meta">法定公布截止日倒數：月營收每月 10 日前公告上月營收；季財報 Q1 5/15、Q2 8/14、Q3 11/14、年報（含 Q4）3/31。這是法定截止日，不是各公司實際公布日——實際公布日以公開資訊觀測站為準，個別公司常提早公布。倒數的意義是「資料最晚何時齊全、辯論與分數何時可重跑」。不構成投資建議。</p>
+<p class="meta" id="cal_cov"></p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">下一個截止日</h3>
+<div class="tbl-wrap"><table><thead><tr><th class="l">事項</th><th class="l">截止日</th><th>剩餘天數</th></tr></thead><tbody id="r_next"></tbody></table></div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">月營收法定時程（未來 4 期）</h3>
+<div class="tbl-wrap"><table><thead><tr><th class="l">營收月份</th><th class="l">截止日</th><th>剩餘天數</th></tr></thead><tbody id="r_rev"></tbody></table></div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">季財報法定時程（未來 4 期）</h3>
+<div class="tbl-wrap"><table><thead><tr><th class="l">財報期別</th><th class="l">截止日</th><th>剩餘天數</th></tr></thead><tbody id="r_earn"></tbody></table></div>
+<p class="meta">註：2026 年 Q3 財報截止日為 11/14（週六），實務上多數公司會在截止日前一至二週公布；10 月營收截止日為 11/10。兩者一到，六大指標分數與多空辯論就可重跑。</p>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tab-btn');
+  function show(name){
+    var found=false;
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-tab')===name;
+      if(on)found=true;
+      b.classList.toggle('active',on);
+      document.getElementById('pane-'+b.getAttribute('data-tab')).classList.toggle('active',on);
+    });
+    if(!found&&btns.length)show(btns[0].getAttribute('data-tab'));
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var name=b.getAttribute('data-tab');
+      show(name);
+      history.replaceState(null,'','#'+name);
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
+  show(location.hash.slice(1));
+})();
+</script>
 <script>
 const fmtCash=v=>v==null?'待公告':v;
 const fmtY=v=>v==null?'—':v.toFixed(2)+'%';
@@ -64,7 +125,22 @@ fetch('../assets/data/dividend_latest.json').then(r=>r.json()).then(j=>{
   document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')run();});
 });
 </script>
-<p class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</p>
+<script>
+const calDleft=n=>n===0?'今天':(n===1?'明天':n+' 天');
+fetch('../assets/data/calendar_latest.json').then(r=>r.json()).then(j=>{
+  document.getElementById('cal_cov').textContent='截至 '+j.asof+'。';
+  const nr=j.next_revenue, ne=j.next_earnings;
+  document.getElementById('r_next').innerHTML=
+    '<tr><td class="l">'+nr.label+'公布截止</td><td class="l num">'+nr.deadline+'</td><td class="num">'+calDleft(nr.days_left)+'</td></tr>'+
+    '<tr><td class="l">'+ne.label+'公布截止</td><td class="l num">'+ne.deadline+'</td><td class="num">'+calDleft(ne.days_left)+'</td></tr>';
+  document.getElementById('r_rev').innerHTML=j.revenue_schedule.map(x=>'<tr><td class="l">'+x.label+'</td><td class="l num">'+x.deadline+'</td><td class="num">'+calDleft(x.days_left)+'</td></tr>').join('');
+  document.getElementById('r_earn').innerHTML=j.earnings_schedule.map(x=>'<tr><td class="l">'+x.label+'</td><td class="l num">'+x.deadline+'</td><td class="num">'+calDleft(x.days_left)+'</td></tr>').join('');
+});
+</script>
+<footer class="site"><div class="wrap">
+<div>⚠️ 本工具為公開資料整理，不構成投資建議；過去表現不代表未來。</div>
+<div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
+</div></footer>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>

@@ -25,7 +25,6 @@
 <button data-t="fund" class="on" type="button">基本面</button>
 <button data-t="chip" type="button">籌碼</button>
 <button data-t="level" type="button">位階</button>
-<button data-t="report" type="button">報告</button>
 </div>
 </div>
 <div id="tab-fund">
@@ -63,9 +62,6 @@
 <p><a class="btn" id="go_five" href="fiveline.html">開啟樂活五線譜（自動帶入代號）</a></p>
 <p class="meta">OLS 趨勢線＋殘差 σ 五線譜、樂活通道、情緒標籤。</p></div>
 </div>
-<div id="tab-report" hidden>
-<div class="card"><h3 style="margin-top:0">深度報告</h3><div id="rep_box"><p class="meta">—</p></div></div>
-</div>
 <style>
 .tabs{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
 .tabs button{padding:8px 18px;border:1px solid #ddd;background:#f5f5f5;border-radius:8px;cursor:pointer;font-size:.95rem}
@@ -73,7 +69,7 @@
 </style>
 <script src="../assets/chart.js"></script>
 <script>
-let NAMES={}, H6S={}, H6MONTH='', BRF=null, REP_IDX={};
+let NAMES={}, H6S={}, H6MONTH='', BRF=null;
 let revChart=null, epsChart=null;
 const H6READY=fetch('../assets/data/huang6_names.json').then(r=>r.json()).then(j=>{NAMES=j;}).catch(()=>{});
 async function h6shard(c){
@@ -90,7 +86,6 @@ async function dtready(code){
   try{ const r=await fetch('../assets/data/detail_'+code[0]+'.json');
     if(r.ok) DT=await r.json(); }catch(e){}
 }
-fetch('../assets/data/reports_index.json').then(r=>r.json()).then(j=>{REP_IDX=j;}).catch(()=>{});
 let FUND_IDX=null;
 async function fshard(kind,c){
   // fund_XX.json 容量分片：先查索引再取對應片
@@ -209,11 +204,6 @@ async function load(code){
   document.getElementById('chip_sum').textContent='代號 '+code+(NAMES[code]?' '+NAMES[code]:'')+' 的籌碼數據（法人／融資券／集保）在籌碼工具頁查看。';
   document.getElementById('go_chips').href='chips.html?code='+code;
   document.getElementById('go_five').href='fiveline.html?code='+code;
-  // 報告 tab
-  const rb=document.getElementById('rep_box');
-  rb.innerHTML=REP_IDX[code]
-    ? '<p><a class="btn" href="reports/'+code+'.html" target="_blank" rel="noopener">開啟 '+code+' '+(NAMES[code]||'')+' 深度報告</a></p>'
-    : '<p class="meta">尚無此檔的深度報告。</p>';
   msg.textContent='資料就緒（月營收 '+(rev?rev.length:0)+' 個月、損益 '+(inc?inc.length:0)+' 季）。';
 }
 function go(){
@@ -232,7 +222,7 @@ document.getElementById('s_code').addEventListener('keydown',e=>{if(e.key==='Ent
 </div>
 <footer class="site"><div class="wrap">
 <div>⚠️ 本工具為公開資料整理，不構成投資建議；過去表現不代表未來。</div>
-<div class="meta">資料截至：黃國華六大指標 202611 ｜ 行情 2026-12-16 收盤 ｜ 本頁建置 2026-12-16 20:42</div>
+<div class="meta">資料截至：黃國華六大指標 202611 ｜ 行情 2026-12-21 收盤 ｜ 本頁建置 2026-12-22 12:22</div>
 <div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
 </div></footer>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>

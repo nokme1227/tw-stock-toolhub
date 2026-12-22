@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>月營收動能榜｜台股研究工具站</title>
+<title>月營收動能 × 產業強弱｜台股研究工具站</title>
 <link rel="stylesheet" href="../assets/style.css">
+<style>
+.tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.tab-btn{flex:1;min-width:140px;padding:10px 14px;border:1px solid var(--line);
+border-radius:10px;background:var(--card);color:var(--ink);font-size:1rem;
+font-weight:700;cursor:pointer;font-family:inherit}
+.tab-btn.active{background:var(--accent-bg);color:#3b2f04;border-color:var(--accent-bg)}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -13,6 +22,12 @@
 </div></header>
 <div class="wrap">
 <nav class="back"><a href="../index.html">← 回工具總覽</a></nav>
+<div class="tabs" role="tablist">
+<button class="tab-btn active" type="button" data-tab="revenue">月營收動能</button>
+<button class="tab-btn" type="button" data-tab="industry">產業強弱</button>
+</div>
+<div class="tab-pane active" id="pane-revenue">
+
 <div class="card">
 <h2 style="margin-top:0">月營收動能榜</h2>
 <p class="meta" id="meta">資料來源：月營收序列（最新月 <span id="m"></span>）。YoY＝最新月營收／去年同月營收−1；
@@ -45,6 +60,43 @@ YoY 相關榜單僅列去年同月營收≥1,000 萬元者（排除基期過低�
 <p class="meta">註：未過濾流動性；僅含最新月有數據者；名稱缺者僅顯示代號；10 月營收 11 月中公布後更新。個股詳細月營收請見個股總覽。</p>
 </div>
 </div>
+<div class="tab-pane" id="pane-industry">
+
+<div class="card">
+<h2 style="margin-top:0">產業強弱榜</h2>
+<p class="meta" id="ind_meta"></p>
+<div class="tbl-wrap"><table><thead><tr><th class="l">大分類</th><th>檔數</th><th>平均總分</th><th>平均折價</th><th>高分檔數（≥3.0）</th><th>平均總分月變動</th></tr></thead><tbody id="ind_rows"></tbody></table></div>
+<p class="meta">定義：大分類＝產業字串以「-」切分的第一段；僅列 10 檔以上組別（檔數太少的小組平均數無意義，未列組數與檔數見上）。
+折價定義同復甦篩選：(預估低點 − 現價)／預估低點，現價取收盤價；無估價或無現價者不納入平均折價。
+平均總分月變動＝本組本月平均總分 − 上月平均總分（組內檔數不同亦直接相減）。
+本榜不列殖利率：庫裡殖利率欄位為舊管線殘留、口徑無法驗證，寧可缺也不列錯數。</p>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tab-btn');
+  function show(name){
+    var found=false;
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-tab')===name;
+      if(on)found=true;
+      b.classList.toggle('active',on);
+      document.getElementById('pane-'+b.getAttribute('data-tab')).classList.toggle('active',on);
+    });
+    if(!found&&btns.length)show(btns[0].getAttribute('data-tab'));
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var name=b.getAttribute('data-tab');
+      show(name);
+      history.replaceState(null,'','#'+name);
+    });
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
+  show(location.hash.slice(1));
+})();
+</script>
 <script>
 let DATA=[];
 const fmtYi=v=>v==null?'—':(v/1e8).toFixed(2);
@@ -74,7 +126,20 @@ document.getElementById('f_q').addEventListener('input',e=>{
   el.textContent=s?('代號 '+s[0]+' '+(s[1]||'')+'：營收 '+fmtYi(s[2])+' 億，YoY '+fmtP(s[3])+'，MoM '+fmtP(s[4])+'，連續成長 '+s[5]+' 個月'+(s[6]?'，創 36 個月新高':'')+(s[7]?'，YoY 由負轉正':'')):'查無 '+q;
 });
 </script>
-<p class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</p>
+<script>
+fetch('../assets/data/industry_latest.json').then(r=>r.json()).then(j=>{
+  document.getElementById('ind_meta').textContent='六大指標月份 '+j.month+'（上月 '+j.prev_month+'）｜現價 '+j.quote_date+' 收盤｜共 '+j.industries.length+' 組，另有 '+j.excluded_groups+' 組（'+j.excluded_stocks+' 檔）因檔數不足 10 檔未列。按平均總分降序。';
+  const f=v=>v==null?'—':v.toFixed(2);
+  const fs=v=>v==null?'—':(v>=0?'+':'')+v.toFixed(2);
+  document.getElementById('ind_rows').innerHTML=j.industries.map(x=>
+    '<tr><td class="l">'+x.ind+'</td><td class="num">'+x.count+'</td><td class="num"><b>'+f(x.avg_total)+'</b></td>'+
+    '<td class="num">'+fs(x.avg_disc)+'%</td><td class="num">'+x.high_count+'</td><td class="num">'+fs(x.avg_total_chg)+'</td></tr>').join('');
+});
+</script>
+<footer class="site"><div class="wrap">
+<div>⚠️ 本工具為公開資料整理，不構成投資建議；過去表現不代表未來。</div>
+<div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
+</div></footer>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
