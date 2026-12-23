@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zweig 廣度推力｜台股研究工具站</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1>台股研究工具站</h1>
+<p>台股基本面研究工具 · 總覽＋工具目錄</p>
+</div></header>
+<div class="wrap">
+<nav class="back"><a href="../index.html">← 回工具總覽</a></nav>
+<div class="card">
+<h2 style="margin-top:0">Zweig 廣度推力（台股版，追蹤驗證中）</h2>
+<p class="meta">Martin Zweig 的市場廣度指標：每日上市上漲家數佔比取 10 日 EMA（Zweig 線）；
+跌破 40% 後，最後一次低於 40% 起算 10 個交易日內升到 61.5% 以上，稱為推力成立——
+市場在約兩週內從「多數股票在跌」翻成「多數股票在漲」。40／61.5 是原始 NYSE 門檻，
+台股有漲跌幅限制、組成不同，是否適用正是本頁要追蹤驗證的。</p>
+<p id="state" style="font-size:1.05rem"></p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">Zweig 線（近 250 個交易日）</h3>
+<canvas id="chart" style="width:100%;height:280px"></canvas>
+<p class="meta">紅線 61.5%（推力門檻）、綠線 40%（倒數起點）；圓點為歷史推力成立日。</p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">歷史推力成立訊號</h3>
+<div class="tbl-wrap"><table><thead><tr><th class="l">成立日</th><th>Zweig 線</th><th>0050 後 20 日</th><th>後 60 日</th><th>後 120 日</th></tr></thead><tbody id="sig"></tbody></table></div>
+<p class="meta">2023 年以來以原始門檻只成立過上表次數——訊號極罕見，單靠成立次數驗證會很慢，
+所以下方同時追蹤每一輪「跌破 40% 倒數」的結果與期限內最高點。</p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">倒數回合紀錄（跌破 40% 起算）</h3>
+<div class="tbl-wrap"><table><thead><tr><th class="l">跌破起</th><th class="l">最後低於 40%</th><th>最低 Zweig</th><th>期限內最高</th><th class="l">結果</th></tr></thead><tbody id="eps"></tbody></table></div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">口徑與限制</h3>
+<p class="meta">資料源：本站收盤價庫（TWSE 上市逐檔收盤，含 ETF，2023-01 起）。
+上漲／下跌家數以當日收盤對前一交易日收盤判定，平盤不計入分子分母；
+Zweig 線為上漲佔比的 10 日 EMA（k=2/11）。與 XQ 等軟體的數值可能因股票範圍
+（是否含 ETF／特別股）與 EMA 種子算法不同而不一致，本頁口徑固定如上、不隨軟體調整。
+0050 前瞻報酬已做 2025-06-18 一拆四調整。推力成立只代表上漲家數快速變多，不代表之後一定會漲。</p>
+</div>
+<footer><div class="meta">⚠️ 本站所有內容僅供研究參考，不構成投資建議。投資有風險，請自行判斷。</div>
+<div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
+</footer>
+</div>
+<script>
+fetch('../assets/data/zweig_latest.json').then(r=>r.json()).then(d=>{
+  const s=d.state;
+  let txt='資料截至 '+s.asof+'：Zweig 線 <b>'+s.zweig.toFixed(2)+'</b>，當日上漲佔比 '+s.ratio.toFixed(1)+'%（漲 '+s.up+'／跌 '+s.down+' 家）。';
+  if(s.counting){
+    txt+='<br>⏳ <b>倒數中</b>：最後低於 40% 為 '+s.last_below+'，已過 '+s.days_since_below+'／'+s.window+' 個交易日，期限內升到 61.5% 才算推力成立。';
+  }else{
+    txt+='<br>目前不在倒數中（跌破 40% 才開始倒數）。';
+  }
+  document.getElementById('state').innerHTML=txt;
+  document.getElementById('sig').innerHTML=d.signals.length?d.signals.map(x=>{
+    const f=h=>x.fwd0050[h]!=null?(x.fwd0050[h]>0?'+':'')+x.fwd0050[h].toFixed(1)+'%':'—';
+    return '<tr><td class="l num">'+x.date+'</td><td class="num">'+x.zweig.toFixed(2)+'</td><td class="num">'+f('20')+'</td><td class="num">'+f('60')+'</td><td class="num">'+f('120')+'</td></tr>';
+  }).join(''):'<tr><td class="l" colspan="5">尚無</td></tr>';
+  const oc={thrust:'✅ 推力成立',expired:'期限內未達 61.5',counting:'⏳ 倒數中'};
+  document.getElementById('eps').innerHTML=d.episodes.slice().reverse().map(e=>
+    '<tr><td class="l num">'+e.start+'</td><td class="l num">'+e.last_below+'</td><td class="num">'+e.min_zweig.toFixed(2)+'</td><td class="num">'+(e.peak_in_window!=null?e.peak_in_window.toFixed(2)+'（'+e.peak_date+'）':'—')+'</td><td class="l">'+oc[e.outcome]+(e.thrust_date?' '+e.thrust_date:'')+'</td></tr>'
+  ).join('');
+  draw(d);
+});
+function draw(d){
+  const cv=document.getElementById('chart'),ctx=cv.getContext('2d');
+  const W=cv.clientWidth,H=280,dpr=window.devicePixelRatio||1;
+  cv.width=W*dpr;cv.height=H*dpr;ctx.scale(dpr,dpr);
+  const ser=d.series.slice(-250),n=ser.length;
+  const pad={l:34,r:8,t:10,b:22},iw=W-pad.l-pad.r,ih=H-pad.t-pad.b;
+  const y=v=>pad.t+ih*(1-(v-10)/80),x=i=>pad.l+iw*i/(n-1);
+  ctx.font='11px sans-serif';
+  [20,40,61.5,80].forEach(v=>{
+    ctx.strokeStyle=v===40?'#2e9e5b':v===61.5?'#d64545':'#ccc';
+    ctx.setLineDash(v===40||v===61.5?[]:[3,3]);
+    ctx.beginPath();ctx.moveTo(pad.l,y(v));ctx.lineTo(W-pad.r,y(v));ctx.stroke();
+    ctx.setLineDash([]);ctx.fillStyle='#888';ctx.fillText(v,4,y(v)+4);
+  });
+  ctx.strokeStyle='#2563eb';ctx.lineWidth=1.6;ctx.beginPath();
+  ser.forEach((p,i)=>i?ctx.lineTo(x(i),y(p.zweig)):ctx.moveTo(x(i),y(p.zweig)));
+  ctx.stroke();ctx.lineWidth=1;
+  const sigDates=new Set(d.signals.map(s=>s.date));
+  ser.forEach((p,i)=>{if(sigDates.has(p.date)){
+    ctx.fillStyle='#d64545';ctx.beginPath();ctx.arc(x(i),y(p.zweig),4,0,7);ctx.fill();
+  }});
+  ctx.fillStyle='#888';
+  [0,Math.floor(n/2),n-1].forEach(i=>ctx.fillText(ser[i].date.slice(2),x(i)-16,H-6));
+}
+</script>
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
