@@ -1,16 +1,16 @@
 {
- "asof": "2026-12-22",
- "price_asof": "2026-12-22",
- "extra_price_asof": "2026-12-22",
+ "asof": "2026-12-23",
+ "price_asof": "2026-12-23",
+ "extra_price_asof": "2026-12-23",
  "sources": {
   "twse": "TWT48U_ALL(openapi)",
   "tpex": "tpex_exright_prepost"
  },
  "counts": {
-  "twse": 28,
+  "twse": 26,
   "tpex": 67,
-  "total": 95,
-  "with_yield": 68
+  "total": 93,
+  "with_yield": 21
  },
  "rows": [
   {
@@ -23,7 +23,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.44
+   "yld": null
   },
   {
    "date": "2026-12-15",
@@ -35,7 +35,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.55
+   "yld": null
   },
   {
    "date": "2026-12-15",
@@ -47,7 +47,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.51
+   "yld": null
   },
   {
    "date": "2026-12-15",
@@ -59,7 +59,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.67
+   "yld": null
   },
   {
    "date": "2026-12-15",
@@ -71,7 +71,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 3.78
+   "yld": 3.88
   },
   {
    "date": "2026-12-16",
@@ -83,7 +83,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.21
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -95,7 +95,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.5
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -107,7 +107,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.53
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -119,7 +119,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.27
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -131,7 +131,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.42
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -143,7 +143,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.41
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -155,7 +155,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.44
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -167,7 +167,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.43
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -179,7 +179,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.24
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -191,7 +191,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.05
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -203,7 +203,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.49
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -215,7 +215,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.45
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -227,7 +227,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.29
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -239,7 +239,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.26
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -251,7 +251,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.38
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -263,7 +263,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.37
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -275,7 +275,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.48
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -287,7 +287,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.46
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -299,7 +299,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.5
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -311,7 +311,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.49
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -323,7 +323,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 7.34
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -335,7 +335,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.5
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -347,7 +347,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.59
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -359,7 +359,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 3.05
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -371,7 +371,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.71
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -395,7 +395,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.61
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -407,7 +407,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.81
+   "yld": null
   },
   {
    "date": "2026-12-16",
@@ -419,7 +419,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.01
+   "yld": null
   },
   {
    "date": "2026-12-17",
@@ -431,7 +431,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.63
+   "yld": null
   },
   {
    "date": "2026-12-17",
@@ -443,7 +443,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.5
+   "yld": null
   },
   {
    "date": "2026-12-17",
@@ -455,7 +455,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.58
+   "yld": 2.65
   },
   {
    "date": "2026-12-17",
@@ -467,31 +467,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.78
-  },
-  {
-   "date": "2026-12-18",
-   "code": "00728",
-   "name": "第一金工業30",
-   "market": "上市",
-   "type": "息",
-   "cash": 2.706,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 5.46
-  },
-  {
-   "date": "2026-12-18",
-   "code": "00918",
-   "name": "大華優利高填息30",
-   "market": "上市",
-   "type": "息",
-   "cash": 1.55,
-   "stock_ratio": null,
-   "sub_ratio": null,
-   "sub_price": null,
-   "yld": 5.57
+   "yld": 0.83
   },
   {
    "date": "2026-12-18",
@@ -503,7 +479,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.72
+   "yld": null
   },
   {
    "date": "2026-12-18",
@@ -515,7 +491,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.35
+   "yld": 1.36
   },
   {
    "date": "2026-12-21",
@@ -527,7 +503,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.92
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -539,7 +515,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.16
+   "yld": 2.17
   },
   {
    "date": "2026-12-21",
@@ -551,7 +527,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.41
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -563,7 +539,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.28
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -575,7 +551,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.36
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -587,7 +563,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.48
+   "yld": null
   },
   {
    "date": "2026-12-21",
@@ -599,7 +575,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 4.59
+   "yld": 4.6
   },
   {
    "date": "2026-12-21",
@@ -611,7 +587,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.47
+   "yld": 1.48
   },
   {
    "date": "2026-12-22",
@@ -659,7 +635,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.39
+   "yld": null
   },
   {
    "date": "2026-12-23",
@@ -671,7 +647,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.86
+   "yld": null
   },
   {
    "date": "2026-12-23",
@@ -683,7 +659,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.13
+   "yld": null
   },
   {
    "date": "2026-12-23",
@@ -695,7 +671,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.64
+   "yld": 1.7
   },
   {
    "date": "2026-12-23",
@@ -707,7 +683,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.47
+   "yld": null
   },
   {
    "date": "2026-12-23",
@@ -719,7 +695,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 0.75
+   "yld": null
   },
   {
    "date": "2026-12-23",
@@ -731,7 +707,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.72
+   "yld": 1.75
   },
   {
    "date": "2026-12-23",
@@ -743,7 +719,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.82
+   "yld": 2.92
   },
   {
    "date": "2026-12-23",
@@ -767,7 +743,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 3.64
+   "yld": 3.82
   },
   {
    "date": "2026-12-23",
@@ -779,7 +755,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.48
+   "yld": 2.46
   },
   {
    "date": "2026-12-24",
@@ -803,7 +779,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 4.75
+   "yld": 4.8
   },
   {
    "date": "2026-12-28",
@@ -839,7 +815,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.09
+   "yld": 1.16
   },
   {
    "date": "2026-12-30",
@@ -851,7 +827,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.43
+   "yld": 2.41
   },
   {
    "date": "2026-12-30",
@@ -863,7 +839,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 2.48
+   "yld": 2.45
   },
   {
    "date": "2026-12-30",
@@ -874,7 +850,7 @@
    "cash": 0.0,
    "stock_ratio": null,
    "sub_ratio": 0.05925925,
-   "sub_price": null,
+   "sub_price": 190.0,
    "yld": null
   },
   {
@@ -887,7 +863,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 1.99
+   "yld": 2.0
   },
   {
    "date": "2026-12-31",
@@ -899,7 +875,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 2.41
+   "yld": 2.32
   },
   {
    "date": "2026-12-31",
@@ -1031,7 +1007,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": null,
-   "yld": 0.66
+   "yld": 0.7
   },
   {
    "date": "2027-01-05",
@@ -1067,7 +1043,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.9
+   "yld": 1.95
   },
   {
    "date": "2027-01-06",
@@ -1115,7 +1091,7 @@
    "stock_ratio": null,
    "sub_ratio": null,
    "sub_price": 0.0,
-   "yld": 1.8
+   "yld": 1.76
   },
   {
    "date": "2027-01-06",
