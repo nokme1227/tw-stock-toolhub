@@ -1,18 +1,18 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "source": "FinMind API v4（免費層）",
  "yield_note": "殖利率＝最近年度每股股利／收盤價，與 TWSE 本益比／殖利率表同口徑；2330 已對核 TWSE（11/09 0.98%）與 FinMind（11/10 0.96%），差異來自收盤價不同日。",
  "stocks": {
   "1301": {
    "name": "台塑",
-   "per_date": "2026-12-23",
-   "dividend_yield": 0.86,
-   "per": 22.05,
-   "pbr": 0.54,
-   "foreign_ratio": 32.48,
+   "per_date": "2026-12-24",
+   "dividend_yield": 0.85,
+   "per": 22.35,
+   "pbr": 0.55,
+   "foreign_ratio": 32.49,
    "shares_issued": 6365740781,
-   "close": 58.2,
-   "market_cap_100m": 3704.9,
+   "close": 59.0,
+   "market_cap_100m": 3755.8,
    "div_date": "2026-07-06",
    "div_year": "114年",
    "cash_div": 0.5,
@@ -21,14 +21,14 @@
   },
   "2049": {
    "name": "上銀",
-   "per_date": "2026-12-23",
-   "dividend_yield": 0.53,
-   "per": 42.97,
-   "pbr": 3.3,
-   "foreign_ratio": 39.05,
+   "per_date": "2026-12-24",
+   "dividend_yield": 0.51,
+   "per": 44.73,
+   "pbr": 3.44,
+   "foreign_ratio": 37.74,
    "shares_issued": 353792240,
-   "close": 379.0,
-   "market_cap_100m": 1340.9,
+   "close": 394.5,
+   "market_cap_100m": 1395.7,
    "div_date": "2026-07-14",
    "div_year": "114年",
    "cash_div": 2.0,
@@ -37,14 +37,14 @@
   },
   "2103": {
    "name": "台橡",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.35,
-   "per": 7.02,
-   "pbr": 0.74,
-   "foreign_ratio": 24.77,
+   "per_date": "2026-12-24",
+   "dividend_yield": 1.32,
+   "per": 7.16,
+   "pbr": 0.76,
+   "foreign_ratio": 24.78,
    "shares_issued": 825709978,
-   "close": 20.0,
-   "market_cap_100m": 165.1,
+   "close": 20.4,
+   "market_cap_100m": 168.4,
    "div_date": "2026-06-30",
    "div_year": "114年",
    "cash_div": 0.27,
@@ -53,14 +53,14 @@
   },
   "2308": {
    "name": "台達電",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.17,
-   "per": 29.73,
-   "pbr": 8.08,
-   "foreign_ratio": 58.18,
+   "per_date": "2026-12-24",
+   "dividend_yield": 1.12,
+   "per": 31.08,
+   "pbr": 8.45,
+   "foreign_ratio": 58.22,
    "shares_issued": 2597543329,
-   "close": 990.0,
-   "market_cap_100m": 25715.7,
+   "close": 1035.0,
+   "market_cap_100m": 26884.6,
    "div_date": "2026-06-23",
    "div_year": "114年",
    "cash_div": 11.6,
@@ -69,14 +69,14 @@
   },
   "2330": {
    "name": "台積電",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.07,
-   "per": 21.02,
-   "pbr": 7.65,
+   "per_date": "2026-12-24",
+   "dividend_yield": 1.04,
+   "per": 21.58,
+   "pbr": 7.86,
    "foreign_ratio": 67.38,
    "shares_issued": 25932364970,
-   "close": 2065.0,
-   "market_cap_100m": 535503.3,
+   "close": 2120.0,
+   "market_cap_100m": 549766.1,
    "div_date": "2026-12-16",
    "div_year": "115年第2季",
    "cash_div": 7.00000137,
@@ -85,14 +85,14 @@
   },
   "2345": {
    "name": "智邦",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.0,
-   "per": 20.47,
-   "pbr": 10.19,
-   "foreign_ratio": 53.62,
+   "per_date": "2026-12-24",
+   "dividend_yield": 0.94,
+   "per": 21.77,
+   "pbr": 10.84,
+   "foreign_ratio": 53.72,
    "shares_issued": 561117897,
-   "close": 1495.0,
-   "market_cap_100m": 8388.7,
+   "close": 1590.0,
+   "market_cap_100m": 8921.8,
    "div_date": "2026-12-12",
    "div_year": "不適用",
    "cash_div": 0.0,
@@ -101,14 +101,14 @@
   },
   "2395": {
    "name": "研華",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.37,
-   "per": 41.16,
-   "pbr": 11.28,
-   "foreign_ratio": 35.32,
+   "per_date": "2026-12-24",
+   "dividend_yield": 1.38,
+   "per": 40.86,
+   "pbr": 11.2,
+   "foreign_ratio": 35.34,
    "shares_issued": 872082015,
-   "close": 813.0,
-   "market_cap_100m": 7090.0,
+   "close": 807.0,
+   "market_cap_100m": 7037.7,
    "div_date": "2026-07-25",
    "div_year": "114年",
    "cash_div": 9.1659569,
@@ -117,14 +117,14 @@
   },
   "2409": {
    "name": "友達",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.86,
-   "per": 268.75,
-   "pbr": 1.07,
-   "foreign_ratio": 9.9,
+   "per_date": "2026-12-24",
+   "dividend_yield": 1.89,
+   "per": 265.0,
+   "pbr": 1.05,
+   "foreign_ratio": 9.93,
    "shares_issued": 7547098972,
-   "close": 21.5,
-   "market_cap_100m": 1622.6,
+   "close": 21.2,
+   "market_cap_100m": 1600.0,
    "div_date": "2026-08-06",
    "div_year": "114年",
    "cash_div": 0.4,
@@ -133,14 +133,14 @@
   },
   "2610": {
    "name": "華航",
-   "per_date": "2026-12-23",
-   "dividend_yield": 3.85,
-   "per": 8.81,
-   "pbr": 1.24,
-   "foreign_ratio": 19.32,
+   "per_date": "2026-12-24",
+   "dividend_yield": 3.87,
+   "per": 8.77,
+   "pbr": 1.23,
+   "foreign_ratio": 19.18,
    "shares_issued": 6117941273,
-   "close": 21.05,
-   "market_cap_100m": 1287.8,
+   "close": 20.95,
+   "market_cap_100m": 1281.7,
    "div_date": "2026-07-18",
    "div_year": "114年",
    "cash_div": 0.81445782,
@@ -149,14 +149,14 @@
   },
   "3665": {
    "name": "貿聯-KY",
-   "per_date": "2026-12-23",
-   "dividend_yield": 1.33,
-   "per": 18.6,
-   "pbr": 3.41,
-   "foreign_ratio": 48.98,
+   "per_date": "2026-12-24",
+   "dividend_yield": 1.32,
+   "per": 18.68,
+   "pbr": 3.43,
+   "foreign_ratio": 49.47,
    "shares_issued": 195078405,
-   "close": 1145.0,
-   "market_cap_100m": 2233.6,
+   "close": 1150.0,
+   "market_cap_100m": 2243.4,
    "div_date": "2026-07-21",
    "div_year": "114年",
    "cash_div": 15.18493889,
@@ -165,14 +165,14 @@
   },
   "7769": {
    "name": "鴻勁",
-   "per_date": "2026-12-23",
-   "dividend_yield": 2.66,
-   "per": 21.43,
-   "pbr": 6.96,
-   "foreign_ratio": 19.37,
+   "per_date": "2026-12-24",
+   "dividend_yield": 2.65,
+   "per": 21.47,
+   "pbr": 6.97,
+   "foreign_ratio": 19.39,
    "shares_issued": 179930000,
-   "close": 2445.0,
-   "market_cap_100m": 4399.3,
+   "close": 2450.0,
+   "market_cap_100m": 4408.3,
    "div_date": "2026-08-06",
    "div_year": "114年",
    "cash_div": 54.99174679,
@@ -181,8 +181,13 @@
   }
  },
  "p0": {
-  "delisting_count": 729,
+  "delisting_count": 730,
   "delisting_latest": [
+   {
+    "code": "2314",
+    "name": "台揚",
+    "date": "2026-12-21"
+   },
    {
     "code": "1589",
     "name": "永冠-KY",
@@ -227,11 +232,6 @@
     "code": "3426",
     "name": "台興",
     "date": "2026-06-08"
-   },
-   {
-    "code": "4987",
-    "name": "科誠",
-    "date": "2026-05-29"
    }
   ],
   "split_recent": [
@@ -380,28 +380,28 @@
   ],
   "total_return": {
    "TAIEX": {
-    "date": "2026-12-18",
-    "price": 89018.53
+    "date": "2026-12-24",
+    "price": 88099.85
    },
    "TPEx": {
-    "date": "2026-12-18",
-    "price": 559.42
+    "date": "2026-12-24",
+    "price": 541.03
    }
   },
   "total_inst_latest": {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
    "rows": [
     {
      "name": "Dealer_Hedging",
-     "buy": 2444210480,
-     "sell": 3601108875,
-     "net": -1156898395
+     "buy": 2520992788,
+     "sell": 1902620343,
+     "net": 618372445
     },
     {
      "name": "Dealer_self",
-     "buy": 11710520799,
-     "sell": 8772269976,
-     "net": 2938250823
+     "buy": 6356116924,
+     "sell": 4905605588,
+     "net": 1450511336
     },
     {
      "name": "Foreign_Dealer_Self",
@@ -411,21 +411,21 @@
     },
     {
      "name": "Foreign_Investor",
-     "buy": 488326664632,
-     "sell": 467555806425,
-     "net": 20770858207
+     "buy": 231380197372,
+     "sell": 206080338002,
+     "net": 25299859370
     },
     {
      "name": "Investment_Trust",
-     "buy": 77017785288,
-     "sell": 78100257823,
-     "net": -1082472535
+     "buy": 45657146287,
+     "sell": 50646818834,
+     "net": -4989672547
     },
     {
      "name": "total",
-     "buy": 579499181199,
-     "sell": 558029443099,
-     "net": 21469738100
+     "buy": 285914453371,
+     "sell": 263535382767,
+     "net": 22379070604
     }
    ]
   }
