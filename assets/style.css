@@ -19,10 +19,12 @@ padding:20px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
 .btn{display:inline-block;background:var(--accent-bg);color:#3b2f04;font-weight:700;
 padding:10px 22px;border-radius:8px;text-decoration:none;text-align:center;border:0;cursor:pointer}
 .btn:hover{filter:brightness(.96)}
+.btn-del{background:#fee2e2;color:#991b1b}
 .meta{color:var(--muted);font-size:.85rem}
 footer.site{margin-top:32px;padding:20px 0 36px;color:var(--muted);font-size:.85rem;
 border-top:1px solid var(--line)}
 .tbl-wrap{overflow-x:auto}
+.up{color:#c0392b;font-weight:600}.down{color:#1e8449;font-weight:600}
 table{border-collapse:collapse;width:100%;font-size:.9rem;background:#fff}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 th:first-child,td:first-child,td.l,th.l{text-align:left}

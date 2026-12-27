@@ -1,42 +1,23 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-24",
  "score_month": "202611",
- "fear_asof": "2026-12-21",
- "div_asof": "2026-12-21",
+ "fear_asof": "2026-12-24",
+ "div_asof": "2026-12-25",
  "items": [
   {
    "code": "2395",
    "name": "研華",
-   "close": 853.0,
+   "close": 807.0,
    "score": 3.5,
    "score_month": "202611",
    "trend": null,
-   "tech": [
-    {
-     "flag": "newhigh",
-     "label": "創60日新高",
-     "value": 21.34,
-     "value_label": "60日漲幅"
-    },
-    {
-     "flag": "volume",
-     "label": "量能放大",
-     "value": 3.02,
-     "value_label": "量比"
-    },
-    {
-     "flag": "rsi_hot",
-     "label": "RSI過熱",
-     "value": 76.1,
-     "value_label": "RSI"
-    }
-   ],
+   "tech": [],
    "inst": {
     "trust": {
      "dir": "buy",
-     "days": 14,
-     "cum5": 2448,
-     "latest": 976
+     "days": 17,
+     "cum5": 3191,
+     "latest": 122
     }
    },
    "next_exdiv": null,
@@ -45,39 +26,32 @@
   {
    "code": "2049",
    "name": "上銀",
-   "close": 382.5,
+   "close": 394.5,
    "score": 3.17,
    "score_month": "202611",
    "trend": null,
    "tech": [
     {
-     "flag": "newhigh",
-     "label": "創60日新高",
-     "value": 15.56,
+     "flag": "bullish",
+     "label": "多頭排列",
+     "value": 17.59,
      "value_label": "60日漲幅"
     },
     {
      "flag": "volume",
      "label": "量能放大",
-     "value": 3.84,
+     "value": 2.64,
      "value_label": "量比"
     }
    ],
-   "inst": {
-    "trust": {
-     "dir": "buy",
-     "days": 13,
-     "cum5": 3657,
-     "latest": 2735
-    }
-   },
+   "inst": {},
    "next_exdiv": null,
    "fear": null
   },
   {
    "code": "7769",
    "name": "鴻勁",
-   "close": 2820.0,
+   "close": 2450.0,
    "score": 3.5,
    "score_month": "202611",
    "trend": null,
@@ -92,7 +66,7 @@
   {
    "code": "2308",
    "name": "台達電",
-   "close": 1110.0,
+   "close": 1035.0,
    "score": 3.33,
    "score_month": "202611",
    "trend": null,
@@ -107,7 +81,7 @@
   {
    "code": "2345",
    "name": "智邦",
-   "close": 1840.0,
+   "close": 1590.0,
    "score": 3.17,
    "score_month": "202611",
    "trend": null,
@@ -119,7 +93,7 @@
   {
    "code": "3665",
    "name": "貿聯-KY",
-   "close": 1310.0,
+   "close": 1150.0,
    "score": 3.0,
    "score_month": "202611",
    "trend": null,
@@ -127,9 +101,9 @@
    "inst": {
     "trust": {
      "dir": "sell",
-     "days": 12,
-     "cum5": -2183,
-     "latest": -666
+     "days": 15,
+     "cum5": -2286,
+     "latest": -795
     }
    },
    "next_exdiv": null,
