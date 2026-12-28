@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三訊號對齊（大戶＋法人＋價格力道）｜台股研究工具站</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.flag-btn{margin:2px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-size:.9rem}
+.flag-btn.on{background:var(--accent-bg);font-weight:700}
+tr.hot td{background:#fff7e0}
+.pos{color:var(--up)} .neg{color:var(--dn)}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1>台股研究工具站</h1>
+<p>台股基本面研究工具 · 總覽＋工具目錄</p>
+</div></header>
+<div class="wrap">
+<nav class="back"><a href="../index.html">← 回工具總覽</a></nav>
+<div class="card">
+<h2 style="margin-top:0">三訊號對齊：大戶＋法人＋價格力道（描述／篩選工具）</h2>
+<p class="meta">同一檔股票三個時間尺度一起看：<b>大戶</b>（TDCC 集保 ≥400 張持股比例與人數，週快照；
+初升段先看比例、高檔改看人數有沒有偷偷減少）、<b>法人</b>（外資＋投信近 20 日淨買賣超，
+佔總集保股數 %）、<b>價格力道</b>（K 線收盤位置 × 週轉率的 20 日累計，反應最即時，
+但由價格算出、<b>不是內外盤買賣盤力道</b>，不能獨立驗證股價）。
+三者不一定同時同方向，背離標記只是把組合分類，方便篩選與對照，不是買賣訊號。</p>
+<p id="state"></p>
+<div id="filters"></div>
+<p class="meta">搜尋代號或名稱：<input id="q" type="text" placeholder="如 2330" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px"></p>
+</div>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr>
+<th class="l">股票</th><th>收盤</th><th>距60日高</th>
+<th>大戶比例</th><th>大戶4週</th><th>大戶人數</th><th>人數4週</th>
+<th>法人20日</th><th>價格力道20日</th><th>價格力道60日</th><th class="l">標記</th>
+</tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p class="meta" id="count"></p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">口徑與回測限制（先讀）</h3>
+<p class="meta">母體：上市 4 位代號、非 ETF、收盤 ≥10 元、近 20 日均量 ≥100 張、大戶人數 ≥5。
+大戶用張數定義（≥400 張），不受股價漲跌污染門檻；法人不含自營商（避險為噪音）；
+標記門檻：大戶 4 週 ±0.05pp、法人／力道 ±0.02%。
+2026-12-28 回測（規格凍結後跑）：三訊號共同樣本只有 2026-11-02～12-14 共 7 個訊號週、
+崩跌狀態，僅「三同向偏多」初步有預測力（+5／+10／+20 日均超額 +1.30／+2.83／+2.64pp，
+相對同週母體中位數），且可能大半來自價格動能；「三同向偏空」弱、
+「價格弱、法人承接」約無預測力；大戶單訊號半年長樣本 IC 約 0。
+樣本太短，本頁定位為描述／篩選，標記不構成買賣建議。</p>
+</div>
+<footer><div class="meta">⚠️ 本站所有內容僅供研究參考，不構成投資建議。投資有風險，請自行判斷。</div>
+<div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
+</footer>
+</div>
+<script>
+let DATA=null, curFlag=-1;
+function fmt(v,d,suffix){ if(v===null||v===undefined) return '—';
+  const s=(v>0?'+':'')+v.toFixed(d)+(suffix||'');
+  return '<span class="'+(v>0?'pos':(v<0?'neg':''))+'">'+s+'</span>'; }
+function render(){
+  const q=document.getElementById('q').value.trim();
+  const rows=DATA.rows.filter(r=>(curFlag<0||r[12]===curFlag)&&(!q||r[0].includes(q)||r[1].includes(q)));
+  document.getElementById('rows').innerHTML=rows.map(r=>
+    '<tr'+(r[12]===0?' class="hot"':'')+'><td class="l"><b>'+r[0]+'</b> '+r[1]+'</td>'
+    +'<td>'+r[2].toLocaleString()+'</td><td>'+fmt(r[3],1,'%')+'</td>'
+    +'<td>'+r[4].toFixed(2)+'%</td><td>'+fmt(r[5],2,'pp')+'</td>'
+    +'<td>'+r[6].toLocaleString()+'</td><td>'+fmt(r[7],0,'')+'</td>'
+    +'<td>'+fmt(r[8],3,'%')+'<br><span class="meta">'+r[9].toLocaleString()+' 張</span></td>'
+    +'<td>'+fmt(r[10],3,'%')+'</td><td>'+fmt(r[11],3,'%')+'</td>'
+    +'<td class="l">'+DATA.flags[r[12]]+'</td></tr>').join('');
+  document.getElementById('count').textContent='顯示 '+rows.length+' / '+DATA.rows.length+' 檔';
+}
+fetch('../assets/data/triple_latest.json').then(r=>r.json()).then(d=>{
+  DATA=d;
+  document.getElementById('state').innerHTML=
+    '資料截至：股價／價格力道 '+d.asof+'｜法人 '+d.inst_asof+'｜集保大戶 '+d.tdcc_week+'（週快照，本來就比日資料慢）｜母體 '+d.rows.length+' 檔';
+  const counts={}; d.rows.forEach(r=>counts[r[12]]=(counts[r[12]]||0)+1);
+  const f=document.getElementById('filters');
+  const mk=(label,idx)=>{const b=document.createElement('button');b.className='flag-btn'+(idx===curFlag?' on':'');
+    b.textContent=label;b.onclick=()=>{curFlag=idx;
+      document.querySelectorAll('.flag-btn').forEach(x=>x.classList.remove('on'));b.classList.add('on');render();};
+    f.appendChild(b);};
+  mk('全部（'+d.rows.length+'）',-1);
+  d.flags.forEach((name,i)=>{ if(counts[i]) mk(name+'（'+counts[i]+'）',i); });
+  document.getElementById('q').addEventListener('input',render);
+  render();
+}).catch(e=>{document.getElementById('state').textContent='資料載入失敗：'+e;});
+</script>
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
