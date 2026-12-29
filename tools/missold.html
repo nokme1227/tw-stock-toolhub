@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>恐懼區錯殺候選（五線譜 × 六大指標）｜台股研究工具站</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.flag-btn{margin:2px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-size:.9rem}
+.flag-btn.on{background:var(--accent-bg);font-weight:700}
+tr.hot td{background:#fff7e0}
+.pos{color:var(--up)} .neg{color:var(--dn)}
+.tag{display:inline-block;margin:1px;padding:1px 7px;border:1px solid var(--line);border-radius:999px;font-size:.78rem;white-space:nowrap}
+.tag.core{background:var(--accent-bg);font-weight:700}
+th.sortable{cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1>台股研究工具站</h1>
+<p>台股基本面研究工具 · 總覽＋工具目錄</p>
+</div></header>
+<div class="wrap">
+<nav class="back"><a href="../index.html">← 回工具總覽</a></nav>
+<div class="card">
+<h2 style="margin-top:0">恐懼區錯殺候選：五線譜恐懼區 × 六大指標品質（描述／篩選工具）</h2>
+<p class="meta">恐懼區只代表價格相對長期趨勢便宜，不代表公司好——全市場恐懼區裡大多數體質本來就差。
+本頁用漏斗逐層篩：<b>恐懼／極度恐懼區 → 六大指標總分 ≥3.0 且子項無 C → 近 3 月營收齊全且最新月 YoY ≥-5%
+→ 最新季 EPS &gt;0 → 20 日均量 ≥300 張</b>。剩下的只是「價格便宜且體質未見惡化」的候選，
+是不是錯殺還要逐檔查跌因（法說下修、客戶砍單、純估值修正），本頁不做這一步判定。</p>
+<p id="state"></p>
+<p class="meta" id="funnel"></p>
+<div id="filters"></div>
+<p class="meta">搜尋代號或名稱：<input id="q" type="text" placeholder="如 3563" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px"></p>
+</div>
+<div class="card">
+<div class="tbl-wrap"><table>
+<thead><tr>
+<th class="l">股票</th><th>區</th><th>收盤</th><th>趨勢</th><th>-1σ</th>
+<th class="sortable" id="th-total">總分 ↕</th><th>預估低</th>
+<th class="sortable" id="th-ratio">現價/預估低 ↕</th>
+<th>近3月營收YoY</th><th>最新季EPS</th><th>20日均量(張)</th>
+<th>法人20日</th><th class="l">三訊號</th><th class="l">標記</th>
+</tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p class="meta" id="count"></p>
+</div>
+<div class="card">
+<h3 style="margin-top:0">核心觀察池跌因查證（2026-12-29 查證，靜態紀錄）</h3>
+<p class="meta">以下六檔於 2026-12-29 逐檔查證跌因與最新法說（研究初稿經審計，財務數字重算核對）；
+來源連結待補，僅列來源名稱與日期。此區塊為當日紀錄，不隨每日篩選自動更新，
+名單進出核心觀察池時請以查證日期為準重新判讀。</p>
+<ul class="meta" style="line-height:1.7">
+<li><b>3563 牧德</b>：背離最明顯。Q3 毛利率 59.64%、11 月營收年增 77.5% 創新高、訂單能見度一年以上；
+12/15 首度庫藏股 800 張（350–600 元）。來源：MoneyDJ 2026/10/29、自由財經 2026/12/15、中央社 2026/09/30。</li>
+<li><b>6781 AES-KY</b>：估值修正＋毛利壓力。Q3 毛利率 39.06%→36.27%，訂單能見度至 2027 上半年，
+無砍單證據；驗證點 Q4 毛利止跌。來源：財報狗 2026/11/06 法說。</li>
+<li><b>2481 強茂</b>：估值修正。Q3 營收年增 33%、毛利率 37.3%、EPS 年增 115%，查無砍單／下修公告。
+來源：財報狗 2026/11/13、MoneyDJ 2026/11/11。</li>
+<li><b>6531 愛普</b>：不能直接認定錯殺。IPC 因力積電銅鑼廠遷移季減三成（公司稱延後非取消），
+12 月急跌觸發未查證；等 Q4 IPC 回補。來源：優分析 2026/11/11、財報狗 2026/11/10、鉅亨網 2026/12/11。</li>
+<li><b>3013 晟銘電</b>：非純錯殺。缺料＋拉貨波動，訂單能見度約一季；看 VR200 放量、泰國二期 2027Q1 投產。
+來源：自由財經／聯合新聞網 2026/10/1。</li>
+<li><b>6789 采鈺</b>：資訊缺口最大。Q3 毛利率 24.81%→38.42%，最新完整法說停在 2026/8/6，1.6T 量產時程未定。
+來源：財報狗 2026/8/6、MoneyDJ 2026/11/5。</li>
+</ul>
+</div>
+<div class="card">
+<h3 style="margin-top:0">口徑與限制（先讀）</h3>
+<p class="meta">口徑凍結：母體為全市場五線譜掃描 zone＝fear／extreme_fear；六大指標 total≥3.0、
+六子項皆有資料且最低分 ≥1（無 C）；近 3 月營收齊全且最新月 YoY≥-5%；最新季 EPS&gt;0；
+20 日均量 ≥300 張。分級標記：<b>雙便宜</b>＝現價/預估低 &lt;1、<b>法人承接</b>＝法人 20 日累計 &gt;0、
+<b>三同向偏多</b>＝三訊號頁標記；<b>核心觀察池</b>＝雙便宜且法人承接（黃底）。
+限制：恐懼區多為漲多回檔而非真正便宜，趨勢線陡峭的股票跌三成就進恐懼區，
+現價/預估低必須併看（&gt;1 表示黃國華估值尺下仍不便宜）；營收 YoY 高成長常含低基期，
+下季掉下來總分會跟著修；三訊號母體不含全部股票，不在母體者法人欄顯示 —；
+跌因需逐檔查證，本頁候選與標記不構成投資建議。</p>
+</div>
+<footer><div class="meta">⚠️ 本站所有內容僅供研究參考，不構成投資建議。投資有風險，請自行判斷。</div>
+<div class="meta">本站總訪問量 <span id="busuanzi_value_site_pv"></span> 次 ｜ 本站訪客數 <span id="busuanzi_value_site_uv"></span> 人（不蒜子計數，自安裝日起算）</div>
+</footer>
+</div>
+<script>
+let DATA=null, curFilter='all', sortKey='total', sortDir=-1;
+function num(v,d){ return (v===null||v===undefined)?'—':v.toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d}); }
+function pct(v){ if(v===null||v===undefined) return '—';
+  const s=(v>0?'+':'')+v.toFixed(1)+'%';
+  return '<span class="'+(v>0?'pos':(v<0?'neg':''))+'">'+s+'</span>'; }
+function tags(r){
+  let t='';
+  if(r.core) t+='<span class="tag core">核心觀察池</span>';
+  if(r.double_cheap) t+='<span class="tag">雙便宜</span>';
+  if(r.inst_buying) t+='<span class="tag">法人承接</span>';
+  if(r.triple_bullish) t+='<span class="tag">三同向偏多</span>';
+  return t||'—';
+}
+function render(){
+  const q=document.getElementById('q').value.trim();
+  let rows=DATA.rows.filter(r=>{
+    if(curFilter==='core'&&!r.core) return false;
+    if(curFilter==='cheap'&&!r.double_cheap) return false;
+    if(curFilter==='inst'&&!r.inst_buying) return false;
+    if(curFilter==='bull'&&!r.triple_bullish) return false;
+    return !q||r.code.includes(q)||r.name.includes(q);
+  });
+  rows=rows.slice().sort((a,b)=>{
+    const va=a[sortKey], vb=b[sortKey];
+    if(va===null||va===undefined) return 1;
+    if(vb===null||vb===undefined) return -1;
+    return (va-vb)*sortDir;
+  });
+  document.getElementById('rows').innerHTML=rows.map(r=>
+    '<tr'+(r.core?' class="hot"':'')+'><td class="l"><b>'+r.code+'</b> '+r.name+'</td>'
+    +'<td>'+(r.zone==='extreme_fear'?'極度恐懼':'恐懼')+'</td>'
+    +'<td>'+num(r.close,2)+'</td><td>'+num(r.trend,1)+'</td><td>'+num(r.m1,1)+'</td>'
+    +'<td>'+r.total.toFixed(2)+'</td><td>'+num(r.est_low,2)+'</td>'
+    +'<td>'+(r.ratio===null?'—':r.ratio.toFixed(2))+'</td>'
+    +'<td>'+r.rev_yoy_3m.map(pct).join(' / ')+'</td>'
+    +'<td>'+r.eps_label+'<br>'+r.eps.toFixed(2)+'</td>'
+    +'<td>'+r.vol20_lots.toLocaleString()+'</td>'
+    +'<td>'+(r.inst20_pct===null?'—':pct(r.inst20_pct))+'</td>'
+    +'<td class="l">'+(r.triple_flag||'—')+'</td>'
+    +'<td class="l">'+tags(r)+'</td></tr>').join('');
+  document.getElementById('count').textContent='顯示 '+rows.length+' / '+DATA.rows.length+' 檔（點「總分」或「現價/預估低」表頭排序）';
+}
+fetch('../assets/data/missold_latest.json').then(r=>r.json()).then(d=>{
+  DATA=d;
+  document.getElementById('state').textContent=
+    '資料截至：'+d.asof+' 收盤（五線譜掃描）｜候選 '+d.rows.length+' 檔｜核心觀察池 '+d.core_count+' 檔';
+  const f=d.funnel;
+  document.getElementById('funnel').textContent=
+    '漏斗：恐懼區 '+f.fear+' → 六大指標 ≥3 且無 C '+f.huang6+' → 營收過關 '+f.revenue+
+    ' → EPS 過關 '+f.eps+' → 流動性過關 '+f.liquidity+' 檔';
+  const filters=[['all','全部'],['core','核心觀察池'],['cheap','雙便宜'],['inst','法人承接'],['bull','三同向偏多']];
+  const counts={all:d.rows.length,
+    core:d.rows.filter(r=>r.core).length,
+    cheap:d.rows.filter(r=>r.double_cheap).length,
+    inst:d.rows.filter(r=>r.inst_buying).length,
+    bull:d.rows.filter(r=>r.triple_bullish).length};
+  const box=document.getElementById('filters');
+  filters.forEach(([key,label])=>{
+    const b=document.createElement('button');
+    b.className='flag-btn'+(key===curFilter?' on':'');
+    b.textContent=label+'（'+counts[key]+'）';
+    b.onclick=()=>{curFilter=key;
+      document.querySelectorAll('.flag-btn').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on');render();};
+    box.appendChild(b);
+  });
+  document.getElementById('q').addEventListener('input',render);
+  const bindSort=(id,key,dir)=>{document.getElementById(id).onclick=()=>{
+    if(sortKey===key) sortDir=-sortDir; else {sortKey=key;sortDir=dir;} render();};};
+  bindSort('th-total','total',-1);
+  bindSort('th-ratio','ratio',1);
+  render();
+}).catch(e=>{document.getElementById('state').textContent='資料載入失敗：'+e;});
+</script>
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
