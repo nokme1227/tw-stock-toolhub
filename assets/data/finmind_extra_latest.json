@@ -1,18 +1,18 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "source": "FinMind API v4（免費層）",
  "yield_note": "殖利率＝最近年度每股股利／收盤價，與 TWSE 本益比／殖利率表同口徑；2330 已對核 TWSE（11/09 0.98%）與 FinMind（11/10 0.96%），差異來自收盤價不同日。",
  "stocks": {
   "1301": {
    "name": "台塑",
-   "per_date": "2026-12-30",
-   "dividend_yield": 0.83,
-   "per": 22.8,
-   "pbr": 0.56,
+   "per_date": "2026-12-31",
+   "dividend_yield": 0.85,
+   "per": 22.31,
+   "pbr": 0.55,
    "foreign_ratio": 32.53,
    "shares_issued": 6365740781,
-   "close": 60.2,
-   "market_cap_100m": 3832.2,
+   "close": 58.9,
+   "market_cap_100m": 3749.4,
    "div_date": "2026-07-06",
    "div_year": "114年",
    "cash_div": 0.5,
@@ -21,14 +21,14 @@
   },
   "2049": {
    "name": "上銀",
-   "per_date": "2026-12-30",
-   "dividend_yield": 0.52,
-   "per": 43.76,
-   "pbr": 3.36,
+   "per_date": "2026-12-31",
+   "dividend_yield": 0.5,
+   "per": 44.95,
+   "pbr": 3.45,
    "foreign_ratio": 37.26,
    "shares_issued": 353792240,
-   "close": 386.0,
-   "market_cap_100m": 1365.6,
+   "close": 396.5,
+   "market_cap_100m": 1402.8,
    "div_date": "2026-07-14",
    "div_year": "114年",
    "cash_div": 2.0,
@@ -37,14 +37,14 @@
   },
   "2103": {
    "name": "台橡",
-   "per_date": "2026-12-30",
-   "dividend_yield": 1.32,
-   "per": 7.16,
+   "per_date": "2026-12-31",
+   "dividend_yield": 1.33,
+   "per": 7.14,
    "pbr": 0.76,
    "foreign_ratio": 24.72,
    "shares_issued": 825709978,
-   "close": 20.4,
-   "market_cap_100m": 168.4,
+   "close": 20.35,
+   "market_cap_100m": 168.0,
    "div_date": "2026-06-30",
    "div_year": "114年",
    "cash_div": 0.27,
@@ -59,8 +59,8 @@
    "pbr": 8.9,
    "foreign_ratio": 58.15,
    "shares_issued": 2597543329,
-   "close": 1090.0,
-   "market_cap_100m": 28313.2,
+   "close": 1115.0,
+   "market_cap_100m": 28962.6,
    "div_date": "2026-06-23",
    "div_year": "114年",
    "cash_div": 11.6,
@@ -75,8 +75,8 @@
    "pbr": 8.06,
    "foreign_ratio": 67.38,
    "shares_issued": 25932364970,
-   "close": 2175.0,
-   "market_cap_100m": 564028.9,
+   "close": 2150.0,
+   "market_cap_100m": 557545.8,
    "div_date": "2026-12-16",
    "div_year": "115年第2季",
    "cash_div": 7.00000137,
@@ -91,8 +91,8 @@
    "pbr": 11.62,
    "foreign_ratio": 53.63,
    "shares_issued": 561117897,
-   "close": 1705.0,
-   "market_cap_100m": 9567.1,
+   "close": 1875.0,
+   "market_cap_100m": 10521.0,
    "div_date": "2026-12-12",
    "div_year": "不適用",
    "cash_div": 0.0,
@@ -107,8 +107,8 @@
    "pbr": 11.17,
    "foreign_ratio": 35.28,
    "shares_issued": 872082015,
-   "close": 805.0,
-   "market_cap_100m": 7020.3,
+   "close": 801.0,
+   "market_cap_100m": 6985.4,
    "div_date": "2026-07-25",
    "div_year": "114年",
    "cash_div": 9.1659569,
@@ -123,8 +123,8 @@
    "pbr": 1.07,
    "foreign_ratio": 10.13,
    "shares_issued": 7547098972,
-   "close": 21.5,
-   "market_cap_100m": 1622.6,
+   "close": 21.2,
+   "market_cap_100m": 1600.0,
    "div_date": "2026-08-06",
    "div_year": "114年",
    "cash_div": 0.4,
@@ -139,8 +139,8 @@
    "pbr": 1.24,
    "foreign_ratio": 18.92,
    "shares_issued": 6117941273,
-   "close": 21.15,
-   "market_cap_100m": 1293.9,
+   "close": 22.1,
+   "market_cap_100m": 1352.1,
    "div_date": "2026-07-18",
    "div_year": "114年",
    "cash_div": 0.81445782,
@@ -155,8 +155,8 @@
    "pbr": 3.59,
    "foreign_ratio": 49.8,
    "shares_issued": 195078405,
-   "close": 1205.0,
-   "market_cap_100m": 2350.7,
+   "close": 1200.0,
+   "market_cap_100m": 2340.9,
    "div_date": "2026-07-21",
    "div_year": "114年",
    "cash_div": 15.18493889,
@@ -171,8 +171,8 @@
    "pbr": 7.09,
    "foreign_ratio": 19.54,
    "shares_issued": 179930000,
-   "close": 2490.0,
-   "market_cap_100m": 4480.3,
+   "close": 2510.0,
+   "market_cap_100m": 4516.2,
    "div_date": "2026-08-06",
    "div_year": "114年",
    "cash_div": 54.99174679,
@@ -181,17 +181,37 @@
   }
  },
  "p0": {
-  "delisting_count": 730,
+  "delisting_count": 1069,
   "delisting_latest": [
+   {
+    "code": "6674",
+    "name": "鋐寶科技",
+    "date": "2026-12-31"
+   },
    {
     "code": "2314",
     "name": "台揚",
     "date": "2026-12-21"
    },
    {
+    "code": "7752",
+    "name": "世紀樺欣",
+    "date": "2026-12-14"
+   },
+   {
+    "code": "2760",
+    "name": "巨宇翔",
+    "date": "2026-12-03"
+   },
+   {
     "code": "1589",
     "name": "永冠-KY",
     "date": "2026-11-18"
+   },
+   {
+    "code": "2733",
+    "name": "維格餅家",
+    "date": "2026-10-19"
    },
    {
     "code": "00847B",
@@ -204,37 +224,24 @@
     "date": "2026-10-01"
    },
    {
-    "code": "00793B",
-    "name": "群益AAA-A醫療債",
-    "date": "2026-09-17"
+    "code": "1522A",
+    "name": "堤維西甲特",
+    "date": "2026-09-30"
    },
    {
-    "code": "5371",
-    "name": "中光電",
-    "date": "2026-09-03"
-   },
-   {
-    "code": "2867",
-    "name": "三商壽",
-    "date": "2026-09-01"
-   },
-   {
-    "code": "4130",
-    "name": "健亞",
-    "date": "2026-07-28"
-   },
-   {
-    "code": "6806",
-    "name": "森崴能源",
-    "date": "2026-06-23"
-   },
-   {
-    "code": "3426",
-    "name": "台興",
-    "date": "2026-06-08"
+    "code": "6618",
+    "name": "永虹先進",
+    "date": "2026-09-30"
    }
   ],
   "split_recent": [
+   {
+    "code": "6870",
+    "date": "2026-12-28",
+    "type": "面額變更",
+    "before": 531.0,
+    "after": 132.75
+   },
    {
     "code": "0053",
     "date": "2026-12-08",
@@ -297,16 +304,16 @@
     "type": "面額變更",
     "before": 145.5,
     "after": 36.38
-   },
-   {
-    "code": "00631L",
-    "date": "2026-03-31",
-    "type": "",
-    "before": 443.15,
-    "after": 20.14
    }
   ],
   "par_change_recent": [
+   {
+    "code": "6870",
+    "name": "騰雲",
+    "date": "2026-12-28",
+    "before": 531.0,
+    "after": 132.75
+   },
    {
     "code": "6949",
     "name": "沛爾生醫-創",
@@ -369,39 +376,32 @@
     "date": "2025-08-25",
     "before": 546.0,
     "after": 136.5
-   },
-   {
-    "code": "6919",
-    "name": "康霈*",
-    "date": "2025-07-21",
-    "before": 1215.0,
-    "after": 121.5
    }
   ],
   "total_return": {
    "TAIEX": {
-    "date": "2026-12-24",
-    "price": 88099.85
+    "date": "2026-12-31",
+    "price": 89942.13
    },
    "TPEx": {
-    "date": "2026-12-24",
-    "price": 541.03
+    "date": "2026-12-31",
+    "price": 563.65
    }
   },
   "total_inst_latest": {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "rows": [
     {
      "name": "Dealer_Hedging",
-     "buy": 2520992788,
-     "sell": 1902620343,
-     "net": 618372445
+     "buy": 2482059295,
+     "sell": 1773619799,
+     "net": 708439496
     },
     {
      "name": "Dealer_self",
-     "buy": 6356116924,
-     "sell": 4905605588,
-     "net": 1450511336
+     "buy": 4458256025,
+     "sell": 3236134479,
+     "net": 1222121546
     },
     {
      "name": "Foreign_Dealer_Self",
@@ -411,21 +411,21 @@
     },
     {
      "name": "Foreign_Investor",
-     "buy": 231380197372,
-     "sell": 206080338002,
-     "net": 25299859370
+     "buy": 189150952278,
+     "sell": 210622199264,
+     "net": -21471246986
     },
     {
      "name": "Investment_Trust",
-     "buy": 45657146287,
-     "sell": 50646818834,
-     "net": -4989672547
+     "buy": 39601290606,
+     "sell": 39995837163,
+     "net": -394546557
     },
     {
      "name": "total",
-     "buy": 285914453371,
-     "sell": 263535382767,
-     "net": 22379070604
+     "buy": 235692558204,
+     "sell": 255627790705,
+     "net": -19935232501
     }
    ]
   }
